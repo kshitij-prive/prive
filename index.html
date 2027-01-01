@@ -688,7 +688,7 @@
 
     /* TRIP PACKER */
     .pack-form { display: grid; grid-template-columns: 1.8fr 1fr 1fr 0.65fr 1.45fr; gap: 12px; margin-bottom: 12px; }
-    .pack-results { display: grid; grid-template-columns: 1fr 1.35fr; gap: 36px; margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); }
+    .pack-results { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 36px; margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); }
     .pack-trip-title { font-family: var(--didone); font-size: 28px; font-weight: 400; text-transform: uppercase; }
     .pack-trip-meta { font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); margin: 4px 0 20px; }
     .pack-group { margin-bottom: 20px; }
@@ -711,16 +711,17 @@
     /* ============================================================
        BATCH B #1: SHOULD I BUY THIS? SHOPPING ADVISOR
     ============================================================ */
-    .buy-layout { display: grid; grid-template-columns: 340px 1fr; gap: 30px; align-items: start; }
-    .buy-upload-box { border: 1px solid var(--line); padding: 20px; background: #fff; }
+    .buy-layout { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 30px; align-items: start; width: 100%; }
+    .buy-upload-box { border: 1px solid var(--line); padding: 20px; background: #fff; min-width: 0; max-width: 100%; }
     .buy-preview {
-      aspect-ratio: 3 / 4; background: var(--studio); margin-bottom: 14px;
+      position: relative; width: 100%; max-width: 100%; aspect-ratio: 3 / 4; max-height: 440px;
+      background: var(--studio); margin-bottom: 14px;
       display: flex; align-items: center; justify-content: center; padding: 14px; cursor: pointer;
       border: 1px dashed #c8c8c3; overflow: hidden;
     }
-    .buy-preview img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .buy-preview img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
 
-    .verdict-card { border: 1px solid var(--ink); padding: 26px; background: #fff; margin-bottom: 24px; }
+    .verdict-card { border: 1px solid var(--ink); padding: 26px; background: #fff; margin-bottom: 24px; min-width: 0; max-width: 100%; overflow-wrap: break-word; }
     .verdict-top {
       display: flex; align-items: center; justify-content: space-between; gap: 16px;
       padding-bottom: 16px; border-bottom: 1px solid var(--line); margin-bottom: 18px; flex-wrap: wrap;
@@ -734,7 +735,7 @@
     .verdict-badge.skip { background: var(--danger); color: #fff; border-color: var(--danger); }
 
     .verdict-score { font-family: var(--didone); font-size: 30px; line-height: 1; }
-    .verdict-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 22px; }
+    .verdict-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 22px; }
     .verdict-subbox { border: 1px solid var(--line); padding: 14px; background: #fafafa; }
     .verdict-subbox h4 { font-size: 8.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 6px; }
     .verdict-subbox p { font-size: 11px; color: var(--ink-soft); line-height: 1.55; }
@@ -746,13 +747,13 @@
     .mini-strip-img { height: 74px; width: auto; max-width: 72px; object-fit: contain; cursor: pointer; }
 
     .buy-history-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 14px; }
-    .buy-hist-card { border: 1px solid var(--line); padding: 12px; cursor: pointer; transition: border-color 0.15s ease; }
+    .buy-hist-card { border: 1px solid var(--line); padding: 12px; cursor: pointer; transition: border-color 0.15s ease; min-width: 0; overflow: hidden; }
     .buy-hist-card:hover { border-color: var(--ink); }
 
     /* ============================================================
        BATCH B #2: COLOR BALANCE & WARDROBE GAP RADAR
     ============================================================ */
-    .radar-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 26px; margin-bottom: 28px; }
+    .radar-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 26px; margin-bottom: 28px; }
     .radar-card { border: 1px solid var(--line); padding: 22px; background: #fff; }
     .radar-card h3 { font-family: var(--didone); font-size: 21px; font-weight: 400; text-transform: uppercase; margin-bottom: 4px; }
     .radar-card .sub { font-size: 10.5px; color: var(--ink-muted); margin-bottom: 16px; }
@@ -800,7 +801,7 @@
     /* ============================================================
        PROFILE, DNA & SETTINGS
     ============================================================ */
-    .profile-banner-grid { display: grid; grid-template-columns: 270px 1fr; gap: 26px; margin-bottom: 28px; }
+    .profile-banner-grid { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 26px; margin-bottom: 28px; }
     .portrait-card { border: 1px solid var(--line); padding: 18px; background: #fff; }
     .portrait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
     .portrait-thumb {
@@ -832,7 +833,7 @@
     .profile-fields-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
     .profile-fields-grid.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .extractor-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: start; }
-    .dna-intel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+    .dna-intel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
     .dna-intel-grid .dna-card { display: flex; flex-direction: column; }
 
     .dna-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 26px; }
@@ -910,15 +911,17 @@
       .closet-main, .closet-main.expanded { margin-left: 0; margin-right: 0; padding: 14px 16px 80px; }
       .page-container { margin-left: 0; margin-right: 0; padding: 18px 16px 80px; }
       .closet-grid, .closet-grid.cols-4, .closet-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
-      .item-modal-grid, .pack-results, .dna-grid, .settings-grid, .lookbook-grid, .buy-layout, .radar-grid, .profile-banner-grid, .verdict-grid { grid-template-columns: 1fr; }
-      .profile-fields-grid, .buy-history-grid { grid-template-columns: 1fr 1fr; }
+      .item-modal-grid, .pack-results, .dna-grid, .settings-grid, .lookbook-grid, .buy-layout, .radar-grid, .profile-banner-grid, .verdict-grid { grid-template-columns: minmax(0, 1fr); }
+      .profile-fields-grid, .buy-history-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .stats-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .pack-form { grid-template-columns: 1fr 1fr; }
-      .day-grid { grid-template-columns: 1fr; }
+      .pack-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .day-grid { grid-template-columns: minmax(0, 1fr); }
       .search-wrap { width: 105px; }
       .topbar { padding: 0 16px; }
       .brand { font-size: 25px; }
-      .extractor-grid, .dna-intel-grid { grid-template-columns: 1fr; }
+      .extractor-grid, .dna-intel-grid { grid-template-columns: minmax(0, 1fr); }
+      .buy-preview { max-height: 360px; }
+      .buy-upload-box, .verdict-card { padding: 16px; }
     }
 
     /* DEDICATED PHONE UX FOR STYLE STUDIO & TOUCH ERGONOMICS */
@@ -1013,8 +1016,8 @@
       }
 
       /* Mobile tap targets for DNA/Settings */
-      .profile-fields-grid { grid-template-columns: 1fr 1fr; }
-      .profile-fields-grid.two-col { grid-template-columns: 1fr; }
+      .profile-fields-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .profile-fields-grid.two-col { grid-template-columns: minmax(0, 1fr); }
       .settings-card .btn, .dna-card .btn { min-height: 42px; }
       .modal-close { min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center; top: 8px; right: 8px; }
     }
@@ -1169,7 +1172,7 @@
     #copyEditModal { z-index: 490; }
 
     @media (max-width: 1040px) {
-      .vault-grid { grid-template-columns: 1fr; }
+      .vault-grid { grid-template-columns: minmax(0, 1fr); }
       .mobile-sync-trigger.configured { display: inline-flex; }
       .vault-meta-row { margin-left: 0; width: 100%; }
       .editorial-bar {
@@ -1178,6 +1181,17 @@
       }
       .editorial-bar-hint { display: none; }
     }
+
+    /* V7.1 GLOBAL GRID OVERFLOW GUARD (PREVENTS HORIZONTAL BLOWOUT ON MOBILE) */
+    .buy-layout > *, .pack-results > *, .radar-grid > *, .dna-grid > *, .dna-intel-grid > *,
+    .settings-grid > *, .profile-banner-grid > *, .extractor-grid > *, .lookbook-grid > *,
+    .buy-history-grid > *, .verdict-grid > *, .day-grid > *, .item-modal-grid > *,
+    .pack-form > *, .vault-grid > *, .profile-fields-grid > *, .gap-item > * {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .page-container, .closet-main { max-width: 100vw; }
+    .mini-strip-row, .lb-strip, .day-strip, .flatlay-hero { max-width: 100%; }
 
   </style>
 </head>
@@ -1243,6 +1257,7 @@
                 <option value="Formal">FORMAL</option>
                 <option value="Ceremonial">CEREMONIAL</option>
                 <option value="Athletic">ATHLETIC</option>
+                <option value="Outdoors">OUTDOORS</option>
               </select>
 
               <select id="filterSeason" class="filter-select" onchange="renderCloset()">
@@ -1361,6 +1376,7 @@
             <button type="button" class="occasion-chip" onclick="applyQuickOccasion('Evening wedding or cocktail reception — commanding and refined')">Cocktail &amp; Wedding</button>
             <button type="button" class="occasion-chip" onclick="applyQuickOccasion('Daytime ceremony or family celebration — graceful, breathable comfort')">Daytime Ceremony</button>
             <button type="button" class="occasion-chip" onclick="applyQuickOccasion('Long-haul flight and arrival — composed comfort, easy layers')">Departure</button>
+            <button type="button" class="occasion-chip" onclick="applyQuickOccasion('Outdoor hike or mountain trek — technical layering, weather protection, and trail-ready footwear')">Outdoors &amp; Trail</button>
           </div>
 
           <div class="studio-prefs-bar">
@@ -1476,7 +1492,7 @@
           </div>
         </div>
 
-        <div style="display:grid; grid-template-columns:1.25fr 1.75fr; gap:12px; margin-bottom:16px;">
+        <div style="display:grid; grid-template-columns:minmax(0, 1.25fr) minmax(0, 1.75fr); gap:12px; margin-bottom:16px;">
           <div>
             <label class="field-label">FORECAST</label>
             <div style="display:flex; gap:8px;">
@@ -1525,7 +1541,7 @@
               <input type="text" id="buyName" class="field-input" placeholder="e.g., Charcoal brushed-wool overshirt" />
             </div>
 
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:11px;">
+            <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:10px; margin-bottom:11px;">
               <div>
                 <label class="field-label">CATEGORY</label>
                 <select id="buyCategory" class="field-select">
@@ -1821,7 +1837,7 @@
             <h3>Brand Identity</h3>
             <p class="settings-desc">Personalize your masthead, home city, and currency directly from this page.</p>
 
-            <div style="display:grid; grid-template-columns:1.3fr 1fr 0.7fr; gap:10px; margin-bottom:12px;">
+            <div style="display:grid; grid-template-columns:minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 0.7fr); gap:10px; margin-bottom:12px;">
               <div>
                 <label class="field-label">MASTHEAD NAME</label>
                 <input type="text" id="settingBrandName" class="field-input" placeholder="PRIVÉ" onkeydown="if(event.key==='Enter') saveBrandIdentity();" />
@@ -2080,7 +2096,8 @@
       'Smart Casual',
       'Formal',
       'Ceremonial',
-      'Athletic'
+      'Athletic',
+      'Outdoors'
     ];
 
     const SEASON_OPTIONS = [
@@ -2356,10 +2373,13 @@ PROPORTION & SILHOUETTE FOR 178 CM · 71 KG · 16% BODY FAT:
 
     function normalizeFormalities(val) {
       const list = parseTagList(val, ['Smart Casual']);
-      return list.map(v => {
-        const match = FORMALITY_OPTIONS.find(o => o.toLowerCase() === v.toLowerCase());
+      const mapped = list.map(v => {
+        const low = v.toLowerCase();
+        if (['outdoor', 'outdoors', 'hiking', 'trekking', 'adventure', 'trail'].includes(low)) return 'Outdoors';
+        const match = FORMALITY_OPTIONS.find(o => o.toLowerCase() === low);
         return match || v;
       });
+      return parseTagList(mapped, ['Smart Casual']);
     }
 
     function normalizeSeasons(val) {
@@ -3015,7 +3035,7 @@ ${p.blueprint}`;
   "colorHex": "#hexcode matching dominant garment color",
   "fabric": "Visible material/texture (or fragrance notes if Fragrances)",
   "fit": "Cut/silhouette",
-  "formality": ["Array of 1 to 3 applicable values strictly from: Casual, Smart Casual, Formal, Ceremonial, Athletic — e.g. a navy pinstripe blazer can be ['Formal', 'Ceremonial', 'Smart Casual']"],
+  "formality": ["Array of 1 to 3 applicable values strictly from: Casual, Smart Casual, Formal, Ceremonial, Athletic, Outdoors — use 'Outdoors' for hiking, trekking, technical shells, trail footwear, and adventure gear; e.g. a navy pinstripe blazer can be ['Formal', 'Ceremonial', 'Smart Casual']"],
   "season": ["Array of applicable values strictly from: All Year, Spring, Summer, Monsoon, Autumn/Fall, Pre-Winter, Winter"],
   "notes": "One crisp editorial styling note."
 }
@@ -3701,7 +3721,7 @@ Be candid: if it duplicates what they already own or clashes with their warm-oli
     "colorHex": "#hexcode",
     "fabric": "Visible material/texture",
     "fit": "Cut/silhouette",
-    "formality": ["Array of 1 to 3 applicable values from: Casual, Smart Casual, Formal, Ceremonial, Athletic"],
+    "formality": ["Array of 1 to 3 applicable values from: Casual, Smart Casual, Formal, Ceremonial, Athletic, Outdoors (use 'Outdoors' for hiking, trekking, technical shells, and adventure gear)"],
     "season": ["Array of applicable values from: All Year, Spring, Summer, Monsoon, Autumn/Fall, Pre-Winter, Winter"],
     "notes": "1 crisp editorial note"
   },
@@ -3842,8 +3862,8 @@ Be candid: if it duplicates what they already own or clashes with their warm-oli
       sec.style.display = 'block';
       grid.innerHTML = state.buyHistory.map(ev => `
         <div class="buy-hist-card" onclick="openBuyHistoryItem('${ev.id}')">
-          <div style="aspect-ratio:4/3; background:var(--studio); display:flex; align-items:center; justify-content:center; padding:8px; margin-bottom:8px;">
-            <img src="${ev.image}" style="max-width:100%; max-height:100%; object-fit:contain;" />
+          <div style="width:100%; aspect-ratio:4/3; overflow:hidden; background:var(--studio); display:flex; align-items:center; justify-content:center; padding:8px; margin-bottom:8px;">
+            <img src="${ev.image}" style="width:100%; height:100%; object-fit:contain; display:block;" />
           </div>
           <div style="font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-muted);">${esc(ev.verdict)} · ${esc(ev.score || '')}</div>
           <div style="font-size:10px; text-transform:uppercase; letter-spacing:0.05em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:2px;">${esc(ev.detectedItem?.name || ev.headline || 'Evaluation')}</div>
@@ -4332,7 +4352,7 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
     function exportBackup() {
       const payload = {
         exportedAt: new Date().toISOString(),
-        version: 7,
+        version: 8,
         brandName: state.settings.brandName,
         homeCity: state.settings.homeCity,
         currency: state.settings.currency,
@@ -5138,7 +5158,7 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
           // 5. Commit merged vault/state.json
           setSyncProgress(true, 'SAVING VAULT MANIFEST...', 92);
           const manifestPayload = {
-            version: 7,
+            version: 8,
             syncedAt: new Date().toISOString(),
             brand: {
               brandName: state.settings.brandName,
