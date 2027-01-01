@@ -1583,7 +1583,574 @@
       .pin-import-row { grid-template-columns: minmax(0, 1fr); }
     }
 
+    /* ============================================================
+       V10: GAP ANALYZER COLOR CIRCLES & DOBI PURCHASE CARDS
+    ============================================================ */
+    .gap-invest-band {
+      margin: 12px 0 14px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      background: #fcfcfb;
+    }
+    .gap-invest-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .gap-color-circles {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .gap-color-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 9px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    .gap-color-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55);
+      flex-shrink: 0;
+      display: inline-block;
+    }
+    .gap-shop-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .gap-shop-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      background: #fff;
+      text-decoration: none;
+      color: inherit;
+      overflow: hidden;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+      min-width: 0;
+    }
+    .gap-shop-card:hover {
+      border-color: var(--ink);
+      transform: translateY(-1px);
+    }
+    .gap-shop-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: var(--studio);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .gap-shop-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .gap-shop-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px;
+      text-align: center;
+      background: linear-gradient(180deg, #f5f4f0 0%, #eceae4 100%);
+    }
+    .gap-shop-fallback-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+    .gap-shop-fallback-brand {
+      font-family: var(--didone);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+    .gap-shop-badge {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      background: rgba(0, 0, 0, 0.8);
+      color: #fff;
+      font-size: 7px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 2px 6px;
+    }
+    .gap-shop-badge.live { background: var(--ok); }
+    .gap-shop-body {
+      padding: 8px 9px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1;
+    }
+    .gap-shop-store {
+      font-size: 8px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+    .gap-shop-title {
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .gap-shop-cta {
+      margin-top: auto;
+      padding-top: 5px;
+      font-size: 8px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .vault-remember-row {
+      margin: 0 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 900px) {
+      .gap-shop-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+      .gap-item {
+        grid-template-columns: 30px minmax(0, 1fr);
+        gap: 10px;
+        padding: 14px;
+      }
+      .gap-rank { font-size: 22px; }
+    }
+
+    /* ============================================================
+       V11: CUSTOM OUTLET TABLE, SEAMLESS AUDIT HISTORY, DOBI MEMORY,
+            EDITORIAL AI STUDIO & FLOATING DOBI CHATBOT
+    ============================================================ */
+    /* Two-column Preferred Websites Table in Settings */
+    .store-table-wrap {
+      border: 1px solid var(--line);
+      background: #fafafa;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+    .store-table-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) 30px;
+      gap: 8px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 8px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+    }
+    .store-table-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+    .store-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr) 30px;
+      gap: 8px;
+      align-items: center;
+    }
+    .store-row .field-input {
+      padding: 7px 9px;
+      font-size: 11px;
+    }
+    .store-row-del {
+      width: 30px;
+      height: 32px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink-muted);
+      font-size: 15px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+    .store-row-del:hover {
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    /* Seamless Descending Gap Analyzer Audit Stack */
+    .audit-stream {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .audit-block {
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 22px;
+    }
+    .audit-block.is-latest {
+      border-color: var(--ink);
+    }
+    .audit-block-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .audit-badge-latest {
+      display: inline-block;
+      background: var(--ink);
+      color: #fff;
+      font-size: 7.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .audit-phase-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 11px 14px;
+      margin-bottom: 16px;
+      border: 1px solid var(--ink);
+      background: #fafafa;
+      font-size: 9.5px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+    .audit-phase-bar.show { display: flex; }
+
+    /* DOBI Learned Memory Section in Profile & DNA */
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 14px;
+    }
+    .memory-pill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .memory-item-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      background: #fafafa;
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+    .memory-item-row button {
+      color: var(--ink-light);
+      font-size: 13px;
+      line-height: 1;
+      padding: 0 3px;
+      flex-shrink: 0;
+    }
+    .memory-item-row button:hover { color: var(--danger); }
+
+    /* Editorial Mode AI Ideas inside Copy Edit Modal */
+    .ai-ideas-wrap {
+      margin: 14px 0 16px;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      display: none;
+    }
+    .ai-ideas-wrap.show { display: block; }
+    .ai-idea-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .ai-idea-card {
+      text-align: left;
+      width: 100%;
+      border: 1px solid var(--line);
+      background: #fafafa;
+      padding: 10px 12px;
+      transition: all 0.14s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .ai-idea-card:hover {
+      border-color: var(--ink);
+      background: #fff;
+    }
+    .ai-idea-meta {
+      font-size: 8px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ai-idea-text {
+      font-size: 11.5px;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    /* FLOATING DOBI CHATBOT FAB & DRAWER */
+    .dobi-fab {
+      position: fixed;
+      right: 26px;
+      bottom: 24px;
+      z-index: 440;
+      background: var(--ink);
+      color: #fff;
+      border: 1px solid #000;
+      padding: 11px 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+      transition: transform 0.18s ease, opacity 0.18s ease, background 0.18s ease;
+    }
+    .dobi-fab:hover {
+      background: #222;
+      transform: translateY(-2px);
+    }
+    .dobi-fab-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #6ee7b7;
+      box-shadow: 0 0 8px rgba(110, 231, 183, 0.8);
+    }
+    body.editorial-mode .dobi-fab { bottom: 76px; }
+    body.dobi-open .dobi-fab { opacity: 0; pointer-events: none; transform: translateY(8px); }
+
+    .dobi-drawer {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      width: 392px;
+      max-width: calc(100vw - 24px);
+      height: 580px;
+      max-height: calc(100vh - 96px);
+      background: #fff;
+      border: 1px solid var(--ink);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22);
+      z-index: 470;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .dobi-drawer.open { display: flex; }
+
+    .dobi-drawer-head {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      background: #0d0d0d;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .dobi-drawer-title {
+      font-family: var(--didone);
+      font-size: 20px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .dobi-drawer-sub {
+      font-size: 8px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #a8a8a8;
+      margin-top: 3px;
+    }
+    .dobi-head-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dobi-head-btn {
+      font-size: 8px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c7c7c7;
+      border: 1px solid #444;
+      padding: 4px 8px;
+    }
+    .dobi-head-btn:hover { color: #fff; border-color: #fff; }
+    .dobi-close-btn {
+      color: #fff;
+      font-size: 20px;
+      line-height: 1;
+      padding: 2px 6px;
+    }
+
+    .dobi-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: #fafaf8;
+    }
+    .dobi-msg {
+      max-width: 88%;
+      padding: 10px 12px;
+      font-size: 11px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .dobi-msg.user {
+      align-self: flex-end;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    .dobi-msg.assistant {
+      align-self: flex-start;
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .dobi-action-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px solid var(--line);
+    }
+    .dobi-action-pill {
+      font-size: 8px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      background: #f3faf6;
+      color: var(--ok);
+      border: 1px solid #b9dec8;
+    }
+
+    .dobi-quick-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 8px 12px;
+      border-top: 1px solid var(--line);
+      background: #fff;
+      scrollbar-width: none;
+    }
+    .dobi-quick-row::-webkit-scrollbar { display: none; }
+    .dobi-quick-chip {
+      flex-shrink: 0;
+      border: 1px solid var(--line);
+      padding: 4px 9px;
+      font-size: 8.5px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background: #fff;
+      white-space: nowrap;
+    }
+    .dobi-quick-chip:hover { border-color: var(--ink); color: var(--ink); }
+
+    .dobi-input-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--line);
+      background: #fff;
+      align-items: end;
+    }
+    .dobi-input {
+      width: 100%;
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      font-size: 11.5px;
+      outline: none;
+      resize: none;
+      min-height: 38px;
+      max-height: 92px;
+      line-height: 1.4;
+    }
+    .dobi-input:focus { border-color: var(--ink); }
+
+    @media (max-width: 900px) {
+      .store-table-head, .store-row {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr) 32px;
+      }
+      .memory-grid { grid-template-columns: minmax(0, 1fr); }
+      .dobi-fab { right: 14px; bottom: calc(18px + env(safe-area-inset-bottom)); padding: 10px 15px; }
+      body.studio-active .dobi-fab { bottom: calc(76px + env(safe-area-inset-bottom)); }
+      body.editorial-mode .dobi-fab { bottom: calc(84px + env(safe-area-inset-bottom)); }
+      .dobi-drawer {
+        left: 0; right: 0; bottom: 0;
+        width: 100vw; max-width: 100vw;
+        height: 82vh; max-height: 82vh;
+        border-left: none; border-right: none; border-bottom: none;
+      }
+    }
+
   </style>
+  <style id="dobiLiveTheme"></style>
 </head>
 <body class="studio-blend">
   <!-- TOP HEADER -->
@@ -1613,12 +2180,12 @@
     <button class="rail-btn active" data-view="closet" onclick="switchView('closet')"><span data-copy-key="nav.wardrobe">WARDROBE</span> [<span id="navCount">0</span>]</button>
     <button class="rail-btn" data-view="lookbook" onclick="switchView('lookbook')"><span data-copy-key="nav.lookbook">LOOKBOOK</span> [<span id="lbNavCount">0</span>]</button>
     <button class="rail-btn" data-view="style" onclick="switchView('style')" data-copy-key="nav.atelier">ATELIER</button>
-    <button class="rail-btn" data-view="pack" onclick="switchView('pack')" data-copy-key="nav.voyage">VOYAGE</button>
+    <button class="rail-btn" data-view="pack" onclick="switchView('pack')" data-copy-key="nav.voyage">TRAVEL CONSULTANT</button>
     <div class="rail-divider"></div>
-    <button class="rail-btn" data-view="buy" onclick="switchView('buy')" data-copy-key="nav.acquisitions">ACQUISITIONS</button>
-    <button class="rail-btn" data-view="radar" onclick="switchView('radar')" data-copy-key="nav.edit">THE EDIT</button>
-    <button class="rail-btn" data-view="dna" onclick="switchView('dna')" data-copy-key="nav.dossier">DOSSIER</button>
-    <button class="rail-btn" data-view="settings" onclick="switchView('settings')" data-copy-key="nav.preferences">PREFERENCES</button>
+    <button class="rail-btn" data-view="buy" onclick="switchView('buy')" data-copy-key="nav.acquisitions">BUYING ADVISOR</button>
+    <button class="rail-btn" data-view="radar" onclick="switchView('radar')" data-copy-key="nav.edit">GAP ANALYZER</button>
+    <button class="rail-btn" data-view="dna" onclick="switchView('dna')" data-copy-key="nav.dossier">PROFILE &amp; DNA</button>
+    <button class="rail-btn" data-view="settings" onclick="switchView('settings')" data-copy-key="nav.preferences">SETTINGS</button>
     <button class="rail-btn sync-rail-btn" id="syncRailBtn" onclick="syncWithCloud('merge')" title="Sync with private GitHub vault">
       <span class="sync-dot" id="syncRailDot"></span>
       <span id="syncRailLabel" data-copy-key="nav.sync">SYNC</span>
@@ -1854,7 +2421,7 @@
         <div class="page-header">
           <div>
             <div class="page-kicker">PRIVATE TRAVEL WARDROBE</div>
-            <h1 class="page-title">Voyage</h1>
+            <h1 class="page-title">Travel Consultant</h1>
             <div class="page-subtitle">An edited luggage capsule built for effortless transitions from departure to evening.</div>
           </div>
         </div>
@@ -1913,7 +2480,7 @@
         <div class="page-header">
           <div>
             <div class="page-kicker">PRIVATE ACQUISITION COUNSEL</div>
-            <h1 class="page-title">Acquisitions</h1>
+            <h1 class="page-title">Buying Advisor</h1>
             <div class="page-subtitle">Consider a piece before it enters your wardrobe—reviewed against your complexion, proportion, and collection.</div>
           </div>
         </div>
@@ -1990,9 +2557,9 @@
       <div class="page-container">
         <div class="page-header">
           <div>
-            <div class="page-kicker">COLLECTION BALANCE &amp; CURATION</div>
-            <h1 class="page-title">The Edit</h1>
-            <div class="page-subtitle">A clear view of your palette, seasonal depth, and the additions that will elevate the entire collection.</div>
+            <div class="page-kicker">DOBI · COLLECTION BALANCE &amp; CURATION</div>
+            <h1 class="page-title">Gap Analyzer</h1>
+            <div class="page-subtitle">A clear view of your palette, seasonal depth, and DOBI's vetted additions from credible outlets.</div>
           </div>
           <button class="btn btn-primary" id="runGapAuditBtn" onclick="runGapAudit()">COMMISSION AUDIT</button>
         </div>
@@ -2019,19 +2586,25 @@
           </div>
         </div>
 
-        <!-- AI DEEP GAP AUDIT REPORT -->
+        <!-- AI DEEP GAP AUDIT REPORTS (ALL AUDITS IN DESCENDING ORDER, ONE SEAMLESS PAGE) -->
         <div class="radar-card" id="radarAiSection">
           <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:14px; flex-wrap:wrap; margin-bottom:14px;">
             <div>
-              <div class="page-kicker">BESPOKE WARDROBE AUDIT</div>
+              <div class="page-kicker">DOBI · BESPOKE WARDROBE AUDIT ARCHIVE</div>
               <h3 style="margin:0;">Strategic Additions</h3>
             </div>
             <span id="gapAuditTimestamp" style="font-size:9px; letter-spacing:0.13em; text-transform:uppercase; color:var(--ink-light);"></span>
           </div>
+
+          <div class="audit-phase-bar" id="auditPhaseBar">
+            <span id="auditPhaseText">PHASE 1 OF 2 · ANALYZING WARDROBE...</span>
+            <button type="button" class="btn btn-ghost btn-sm" id="stopAuditBrowseBtn" onclick="stopAuditBrowsing()" style="display:none;">STOP BROWSING</button>
+          </div>
+
           <div id="radarAiContent">
             <div class="empty-state" style="padding:44px 20px;">
               <h3>Begin Your Collection Audit</h3>
-              <p>Select <strong>COMMISSION AUDIT</strong> to identify the five most versatile additions tailored to your complexion, proportions, and House Codes.</p>
+              <p>Select <strong>COMMISSION AUDIT</strong>. DOBI first analyzes your complete wardrobe to propose 5 strategic additions, then browses your saved websites for authentic matches. Every audit stays saved here from newest to oldest.</p>
             </div>
           </div>
         </div>
@@ -2044,7 +2617,7 @@
         <div class="page-header">
           <div>
             <div class="page-kicker">PRIVATE CLIENT RECORD</div>
-            <h1 class="page-title">Client Dossier</h1>
+            <h1 class="page-title">Profile &amp; DNA</h1>
             <div class="page-subtitle">Your measurements, natural coloring, and house codes—guiding every ensemble with quiet precision.</div>
           </div>
           <button class="btn btn-primary" onclick="saveProfileAndDNA()">SAVE DOSSIER</button>
@@ -2179,6 +2752,41 @@
             </div>
           </div>
         </div>
+
+        <!-- 04. DOBI CONTINUOUS LEARNING MEMORY -->
+        <div class="dna-section-head">
+          <span class="dna-section-label">04 · DOBI Continuous Memory</span>
+          <span class="dna-section-hint">Auto-Learned Likes, Dislikes &amp; App Interactions (Synced Across Devices)</span>
+        </div>
+
+        <div class="dna-card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+            <div>
+              <h3 style="margin-bottom:4px;">DOBI's Learned Taste Profile</h3>
+              <p style="margin-bottom:0;">DOBI quietly learns from every look you archive, wear, hold, decline, swap, acquire, or pin across laptop and phone.</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+              <span id="dobiMemoryStats" style="font-size:9px; letter-spacing:0.13em; text-transform:uppercase; color:var(--ink-light);">0 SIGNALS LEARNED</span>
+              <button type="button" class="btn btn-primary btn-sm" id="synthesizeMemoryBtn" onclick="synthesizeDobiMemory(false)">SYNTHESIZE WITH DOBI</button>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="clearDobiMemory()">RESET MEMORY</button>
+            </div>
+          </div>
+
+          <label class="field-label" style="margin-top:12px;">DOBI'S LIVING TASTE SUMMARY (FED INTO EVERY STYLING DECISION)</label>
+          <textarea id="dobiTasteSummaryInput" class="field-textarea" style="min-height:82px; margin-bottom:8px;" placeholder="As you interact with PRIVÉ—or tap SYNTHESIZE WITH DOBI—DOBI distills your evolving preferences here."></textarea>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="saveDobiTasteSummaryManual()">SAVE TASTE SUMMARY</button>
+
+          <div class="memory-grid">
+            <div>
+              <div class="field-label">LEARNED LIKES &amp; AFFINITIES</div>
+              <div class="memory-pill-list" id="dobiLikesList"></div>
+            </div>
+            <div>
+              <div class="field-label">LEARNED DISLIKES &amp; FRICTION</div>
+              <div class="memory-pill-list" id="dobiDislikesList"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -2188,15 +2796,15 @@
         <div class="page-header">
           <div>
             <div class="page-kicker">HOUSE ADMINISTRATION</div>
-            <h1 class="page-title">Preferences</h1>
+            <h1 class="page-title">Settings</h1>
             <div class="page-subtitle">Tailor your house identity, private stylist connection, and archive records.</div>
           </div>
         </div>
 
         <div class="settings-grid">
           <div class="settings-card">
-            <h3>House Intelligence</h3>
-            <p class="settings-desc">Your private access key remains solely within this browser and is never included in exported archives.</p>
+            <h3>DOBI · House Intelligence</h3>
+            <p class="settings-desc">Your private Gemini key powers DOBI and stays strictly inside this browser (never exported or synced to GitHub).</p>
 
             <label class="field-label">GEMINI ACCESS KEY</label>
             <div style="display:flex; gap:8px; margin-bottom:14px;">
@@ -2204,7 +2812,7 @@
               <button class="btn btn-ghost btn-sm" onclick="toggleKeyVisibility()">SHOW</button>
             </div>
 
-            <label class="field-label">INTELLIGENCE MODEL</label>
+            <label class="field-label">DOBI ENGINE MODEL</label>
             <select id="settingModel" class="field-select" style="margin-bottom:14px;">
               <option value="gemini-helium">gemini-helium (Latest Gemini 4 · Free Tier)</option>
               <option value="gemini-4-hydrogen">gemini-4-hydrogen (Gemini 4 · Free Tier)</option>
@@ -2218,9 +2826,21 @@
               <input type="text" id="settingCustomModel" class="field-input" placeholder="e.g., gemini-helium" />
             </div>
 
+            <label class="field-label">APPROVED WEBSITES FOR DOBI TO BROWSE (UNLIMITED)</label>
+            <p class="settings-desc" style="margin-bottom:8px;">In Gap Analyzer, DOBI first diagnoses your wardrobe gaps, then browses these exact website links for authentic matches.</p>
+            <div class="store-table-wrap">
+              <div class="store-table-head">
+                <span>WEBSITE NAME</span>
+                <span>WEBSITE LINK</span>
+                <span></span>
+              </div>
+              <div class="store-table-rows" id="customStoresContainer"></div>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="addCustomStoreRow()">+ ADD MORE</button>
+            </div>
+
             <div style="display:flex; gap:10px; flex-wrap:wrap;">
-              <button class="btn btn-primary" onclick="saveSettings()">SAVE ACCESS</button>
-              <button class="btn btn-secondary" id="testKeyBtn" onclick="testApiKey()">VERIFY CONNECTION</button>
+              <button class="btn btn-primary" onclick="saveSettings()">SAVE DOBI SETTINGS</button>
+              <button class="btn btn-secondary" id="testKeyBtn" onclick="testApiKey()">VERIFY DOBI</button>
             </div>
             <div class="status-box" id="keyStatusBox"></div>
           </div>
@@ -2286,7 +2906,7 @@
           <div class="settings-full-card" id="pinterestSectionCard">
             <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap; margin-bottom:6px;">
               <div>
-                <div class="page-kicker">VISUAL INSPIRATION · CONNECTED TO AI BRAIN</div>
+                <div class="page-kicker">VISUAL INSPIRATION · CONNECTED TO DOBI</div>
                 <h3 style="margin:0;">Pinterest Board</h3>
               </div>
               <span class="vault-meta-row" id="pinterestStatsLabel">0 PINS · 0.00 MB</span>
@@ -2298,7 +2918,7 @@
             <div class="pin-board-actions">
               <button type="button" class="btn btn-primary" id="openPinterestBoardBtn" onclick="openPinterestBoardLink()">OPEN MY PINTEREST BOARD</button>
               <button type="button" class="btn btn-ghost btn-sm" onclick="togglePinterestBoardLinkEditor()">CHANGE LINK</button>
-              <button type="button" class="btn btn-secondary btn-sm" id="studyPinterestBtn" onclick="studyPinterestWithAI()" style="margin-left:auto;">SYNC PINS TO AI BRAIN</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="studyPinterestBtn" onclick="studyPinterestWithAI()" style="margin-left:auto;">SYNC PINS TO DOBI</button>
             </div>
 
             <div class="pin-link-editor" id="pinBoardLinkEditor">
@@ -2330,7 +2950,7 @@
 
             <div class="pin-digest-box">
               <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:6px;">
-                <label class="field-label" style="margin:0;">AI STYLE MINDSET EXTRACTED FROM YOUR PINS (READ BY ATELIER, ACQUISITIONS &amp; VOYAGE)</label>
+                <label class="field-label" style="margin:0;">DOBI STYLE MINDSET EXTRACTED FROM YOUR PINS (READ BY ATELIER, BUYING ADVISOR, TRAVEL &amp; GAP ANALYZER)</label>
                 <span id="pinterestStudiedLabel" style="font-size:8.5px; letter-spacing:0.13em; text-transform:uppercase; color:var(--ink-light);"></span>
               </div>
               <textarea id="pinterestAiDigest" class="field-textarea" style="min-height:90px;" placeholder="Add Pinterest looks above and tap SYNC PINS TO AI BRAIN — Gemini will distill your favorite palettes, proportions, and layering formulas here automatically."></textarea>
@@ -2370,6 +2990,14 @@
                   <button type="button" class="btn btn-ghost btn-sm" onclick="toggleGhTokenVisibility()">SHOW</button>
                 </div>
               </div>
+            </div>
+
+            <div class="vault-remember-row">
+              <label class="check-inline" style="display:inline-flex; align-items:center;">
+                <input type="checkbox" id="settingGhRemember" checked onchange="onToggleGhRemember(this.checked)" />
+                <span>Remember me on this device (save GitHub username &amp; token privately in this browser)</span>
+              </label>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="forgetSavedVaultCredentials()" title="Erase saved GitHub token from this browser">FORGET CREDENTIALS</button>
             </div>
 
             <div class="vault-actions">
@@ -2482,35 +3110,78 @@
       <option value="closet">PAGE: WARDROBE</option>
       <option value="lookbook">PAGE: LOOKBOOK</option>
       <option value="style">PAGE: ATELIER</option>
-      <option value="pack">PAGE: VOYAGE</option>
-      <option value="buy">PAGE: ACQUISITIONS</option>
-      <option value="radar">PAGE: THE EDIT</option>
-      <option value="dna">PAGE: DOSSIER</option>
-      <option value="settings">PAGE: PREFERENCES</option>
+      <option value="pack">PAGE: TRAVEL CONSULTANT</option>
+      <option value="buy">PAGE: BUYING ADVISOR</option>
+      <option value="radar">PAGE: GAP ANALYZER</option>
+      <option value="dna">PAGE: PROFILE &amp; DNA</option>
+      <option value="settings">PAGE: SETTINGS</option>
     </select>
     <button type="button" class="ed-btn" onclick="resetCurrentPageCopy()">RESET PAGE</button>
     <button type="button" class="ed-btn" onclick="resetAllCopy()">RESET ALL</button>
     <button type="button" class="ed-btn done" onclick="toggleEditorialMode(false)">DONE</button>
   </div>
 
-  <!-- EDITORIAL MODE BUTTON / LABEL RENAME MODAL -->
+  <!-- EDITORIAL MODE COPY & AI STUDIO MODAL -->
   <div class="modal-backdrop" id="copyEditModal">
-    <div class="modal-box" style="max-width:440px; padding:30px;">
+    <div class="modal-box" style="max-width:560px; padding:30px;">
       <button class="modal-close" onclick="closeModal('copyEditModal')">&times;</button>
-      <div class="page-kicker">EDITORIAL MODE</div>
-      <h2 class="page-title" style="font-size:24px; margin-bottom:14px;">Rewrite Label</h2>
-      <div style="margin-bottom:14px;">
+      <div class="page-kicker" id="copyEditContextBadge">EDITORIAL MODE</div>
+      <h2 class="page-title" style="font-size:24px; margin-bottom:14px;">Refine Copy</h2>
+      <div style="margin-bottom:10px;">
         <label class="field-label" for="copyEditInput">CUSTOM TEXT</label>
-        <input type="text" id="copyEditInput" class="field-input" onkeydown="if(event.key==='Enter') confirmCopyModalEdit();" />
+        <textarea id="copyEditInput" class="field-textarea" style="min-height:66px;" onkeydown="if(event.key==='Enter' && (event.metaKey || event.ctrlKey)) confirmCopyModalEdit();"></textarea>
       </div>
-      <div style="font-size:10px; color:var(--ink-light); margin-bottom:18px;" id="copyEditDefaultHint"></div>
-      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <div style="font-size:10px; color:var(--ink-light); margin-bottom:14px;" id="copyEditDefaultHint"></div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
         <button type="button" class="btn btn-primary btn-sm" onclick="confirmCopyModalEdit()">APPLY</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="copyAiIdeasBtn" onclick="generateCopyIdeasWithAI()">&#10022; EDIT WITH A.I. (5 IDEAS)</button>
         <button type="button" class="btn btn-ghost btn-sm" onclick="restoreCopyModalDefault()">RESTORE DEFAULT</button>
         <button type="button" class="btn btn-ghost btn-sm" style="margin-left:auto;" onclick="closeModal('copyEditModal')">CANCEL</button>
       </div>
+      <div class="ai-ideas-wrap" id="copyAiIdeasWrap">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <span class="field-label" style="margin:0;">DOBI'S 5 CONTEXTUAL IDEAS (CLICK ANY TO APPLY)</span>
+          <button type="button" class="btn btn-ghost btn-sm" style="padding:3px 8px; font-size:7.5px;" onclick="generateCopyIdeasWithAI()">5 MORE</button>
+        </div>
+        <div class="ai-idea-list" id="copyAiIdeasList"></div>
+      </div>
     </div>
   </div>
+
+  <!-- FLOATING DOBI CHATBOT BUTTON & DRAWER -->
+  <button type="button" class="dobi-fab" id="dobiFab" onclick="toggleDobiChat(true)" title="Chat with DOBI — your private stylist & live app assistant">
+    <span class="dobi-fab-dot"></span>
+    <span>DOBI</span>
+  </button>
+
+  <aside class="dobi-drawer" id="dobiDrawer" aria-label="DOBI Assistant">
+    <div class="dobi-drawer-head">
+      <div>
+        <div class="dobi-drawer-title">DOBI</div>
+        <div class="dobi-drawer-sub" id="dobiDrawerSub">PRIVATE WARDROBE INTELLIGENCE</div>
+      </div>
+      <div class="dobi-head-actions">
+        <button type="button" class="dobi-head-btn" id="dobiUndoBtn" onclick="undoLastDobiLiveChange()" style="display:none;" title="Undo last live app modification">UNDO</button>
+        <button type="button" class="dobi-head-btn" onclick="clearDobiChat()">CLEAR</button>
+        <button type="button" class="dobi-close-btn" onclick="toggleDobiChat(false)" aria-label="Close DOBI">&times;</button>
+      </div>
+    </div>
+
+    <div class="dobi-messages" id="dobiMessages"></div>
+
+    <div class="dobi-quick-row">
+      <button type="button" class="dobi-quick-chip" onclick="sendDobiQuick('Style me for dinner tonight using my best pieces')">Style tonight</button>
+      <button type="button" class="dobi-quick-chip" onclick="sendDobiQuick('What have you learned about my likes and dislikes so far?')">My taste profile</button>
+      <button type="button" class="dobi-quick-chip" onclick="sendDobiQuick('Add Uniqlo India (https://www.uniqlo.com/in/) to my approved outlets')">Add store link</button>
+      <button type="button" class="dobi-quick-chip" onclick="sendDobiQuick('Make the Lookbook subtitle feel more minimalist haute-couture')">Rewrite copy</button>
+      <button type="button" class="dobi-quick-chip" onclick="sendDobiQuick('Make the studio cards a slightly warmer champagne stone tone')">Tweak theme</button>
+    </div>
+
+    <div class="dobi-input-row">
+      <textarea id="dobiChatInput" class="dobi-input" rows="1" placeholder="Ask DOBI to style, remember, rename, add stores, or tweak PRIVÉ..." onkeydown="if(event.key==='Enter' && !event.shiftKey){ event.preventDefault(); sendDobiMessage(); }"></textarea>
+      <button type="button" class="btn btn-primary btn-sm" id="dobiSendBtn" onclick="sendDobiMessage()" style="min-height:38px;">SEND</button>
+    </div>
+  </aside>
 
   <div class="toast" id="toast"></div>
 
@@ -2569,6 +3240,15 @@
       80: 'Rain showers', 81: 'Moderate showers', 82: 'Heavy showers',
       95: 'Thunderstorm', 96: 'Thunderstorm w/ hail'
     };
+
+    const DEFAULT_CUSTOM_STORES = [
+      { id: 'st_zara',       name: 'Zara India',           url: 'https://www.zara.com/in/' },
+      { id: 'st_hm',         name: 'H&M India',            url: 'https://www2.hm.com/en_in/' },
+      { id: 'st_ms',         name: 'Marks & Spencer',      url: 'https://www.marksandspencer.in/' },
+      { id: 'st_pantaloons', name: 'Pantaloons',           url: 'https://www.pantaloons.com/' },
+      { id: 'st_decathlon',  name: 'Decathlon India',      url: 'https://www.decathlon.in/' },
+      { id: 'st_bsc',        name: 'Bombay Shirt Company', url: 'https://www.bombayshirtcompany.com/' }
+    ];
 
     const DEFAULT_PROFILE = {
       age: '30 years - 05/04/1996',
@@ -2629,6 +3309,7 @@ PROPORTION & SILHOUETTE FOR 178 CM · 71 KG · 16% BODY FAT:
       lookbook: [],
       buyHistory: [],
       gapReport: null,
+      gapReports: [],
       activeTripId: null,
       activeCategory: 'ALL',
       gridCols: 4,
@@ -2637,11 +3318,17 @@ PROPORTION & SILHOUETTE FOR 178 CM · 71 KG · 16% BODY FAT:
       flatlayViewMode: 'flatlay',
       editorialMode: false,
       isSyncing: false,
+      stopAuditBrowseRequested: false,
       liveWeather: null,
       copyOverrides: {},
       pinterest: { boardUrl: '', aiDigest: '', lastStudiedAt: '', pins: [] },
-      deletedIds: { items: {}, lookbook: {}, trips: {}, pins: {} },
-      metaUpdatedAt: { profile: 0, dna: 0, copyOverrides: 0, gapReport: 0, brand: 0, pinterest: 0 },
+      dobiMemory: { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0 },
+      dobiChat: [],
+      dobiTheme: { bg: '', studio: '', ink: '', customCss: '' },
+      customOccasions: [],
+      dobiLastUndo: null,
+      deletedIds: { items: {}, lookbook: {}, trips: {}, pins: {}, gapReports: {} },
+      metaUpdatedAt: { profile: 0, dna: 0, copyOverrides: 0, gapReport: 0, brand: 0, pinterest: 0, dobiMemory: 0, dobiTheme: 0, customOccasions: 0 },
       profile: { ...DEFAULT_PROFILE, portraits: [] },
       dna: {
         constitution: DEFAULT_CONSTITUTION,
@@ -2658,6 +3345,9 @@ PROPORTION & SILHOUETTE FOR 178 CM · 71 KG · 16% BODY FAT:
         ghOwner: '',
         ghRepo: 'prive-vault',
         ghToken: '',
+        ghRemember: true,
+        preferredStores: 'Zara, H&M, Marks & Spencer, Pantaloons, Decathlon, Bombay Shirt Company',
+        customStores: DEFAULT_CUSTOM_STORES.map(s => ({ ...s })),
         lastSyncAt: ''
       },
       outfitSlots: [
@@ -2719,7 +3409,15 @@ PROPORTION & SILHOUETTE FOR 178 CM · 71 KG · 16% BODY FAT:
     async function persistLookbook()      { await dbSet('lookbook', state.lookbook); }
     async function persistProfile()       { state.metaUpdatedAt.profile = Date.now(); await Promise.all([dbSet('profile', state.profile), dbSet('metaUpdatedAt', state.metaUpdatedAt)]); }
     async function persistBuyHistory()    { await dbSet('buyHistory', state.buyHistory); }
-    async function persistGapReport()     { state.metaUpdatedAt.gapReport = Date.now(); await Promise.all([dbSet('gapReport', state.gapReport), dbSet('metaUpdatedAt', state.metaUpdatedAt)]); }
+    async function persistGapReport()     {
+      state.gapReport = state.gapReports[0] || state.gapReport || null;
+      state.metaUpdatedAt.gapReport = Date.now();
+      await Promise.all([dbSet('gapReports', state.gapReports), dbSet('gapReport', state.gapReport), dbSet('metaUpdatedAt', state.metaUpdatedAt)]);
+    }
+    async function persistDobiMemory()    { state.metaUpdatedAt.dobiMemory = Date.now(); await Promise.all([dbSet('dobiMemory', state.dobiMemory), dbSet('metaUpdatedAt', state.metaUpdatedAt)]); }
+    async function persistDobiChat()      { await dbSet('dobiChat', state.dobiChat.slice(-40)); }
+    async function persistDobiTheme()     { state.metaUpdatedAt.dobiTheme = Date.now(); await Promise.all([dbSet('dobiTheme', state.dobiTheme), dbSet('metaUpdatedAt', state.metaUpdatedAt)]); }
+    async function persistCustomOccasions(){ state.metaUpdatedAt.customOccasions = Date.now(); await Promise.all([dbSet('customOccasions', state.customOccasions), dbSet('metaUpdatedAt', state.metaUpdatedAt)]); }
     async function persistCopyOverrides() { state.metaUpdatedAt.copyOverrides = Date.now(); await Promise.all([dbSet('copyOverrides', state.copyOverrides), dbSet('metaUpdatedAt', state.metaUpdatedAt)]); }
     async function persistDeletedIds()    { await dbSet('deletedIds', state.deletedIds); }
     async function persistMetaTimestamps(){ await dbSet('metaUpdatedAt', state.metaUpdatedAt); }
@@ -2738,7 +3436,26 @@ PROPORTION & SILHOUETTE FOR 178 CM · 71 KG · 16% BODY FAT:
     }
 
     function saveLocalSettings() {
-      try { localStorage.setItem('atelier_settings_v1', JSON.stringify(state.settings)); } catch (e) {}
+      try {
+        const toStore = { ...state.settings };
+        if (!state.settings.ghRemember) {
+          toStore.ghOwner = '';
+          toStore.ghToken = '';
+        }
+        localStorage.setItem('atelier_settings_v1', JSON.stringify(toStore));
+      } catch (e) {}
+      if (db) {
+        const privCreds = state.settings.ghRemember
+          ? {
+              ghOwner: state.settings.ghOwner || '',
+              ghRepo: state.settings.ghRepo || 'prive-vault',
+              ghToken: state.settings.ghToken || '',
+              ghRemember: true,
+              apiKey: state.settings.apiKey || ''
+            }
+          : { ghOwner: '', ghRepo: state.settings.ghRepo || 'prive-vault', ghToken: '', ghRemember: false, apiKey: state.settings.apiKey || '' };
+        dbSet('devicePrivateAuth', privCreds).catch(() => {});
+      }
     }
 
     function applyBrandIdentity() {
@@ -2961,17 +3678,22 @@ ${p.blueprint}`;
       return state.settings.model || 'gemini-helium';
     }
 
-    async function callGemini({ systemText = '', parts = [], expectJson = false }) {
+    async function callGemini({ systemText = '', parts = [], expectJson = false, useGoogleSearch = false, returnRawMeta = false }) {
       const apiKey = (state.settings.apiKey || '').trim();
-      if (!apiKey) throw new Error('Connect your Gemini access key in Preferences to awaken the Atelier.');
+      if (!apiKey) throw new Error('Connect your Gemini access key in Settings to awaken DOBI.');
 
       const model = getActiveModel();
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
       const body = { contents: [{ role: 'user', parts }] };
       if (systemText) body.system_instruction = { parts: [{ text: systemText }] };
-      body.generationConfig = expectJson
-        ? { responseMimeType: 'application/json', temperature: 0.45 }
-        : { temperature: 0.55 };
+      if (useGoogleSearch) {
+        body.tools = [{ google_search: {} }];
+        body.generationConfig = { temperature: 0.35 };
+      } else {
+        body.generationConfig = expectJson
+          ? { responseMimeType: 'application/json', temperature: 0.45 }
+          : { temperature: 0.55 };
+      }
 
       const res = await fetch(url, {
         method: 'POST',
@@ -2985,12 +3707,17 @@ ${p.blueprint}`;
         if (res.status === 429) throw new Error(`Free-tier rate limit reached (${model}). Wait 30–60s or switch to gemini-3.5-flash-lite.`);
         if (res.status === 401 || res.status === 403) throw new Error(`API key rejected (${res.status}): ${msg}`);
         if (res.status === 404) throw new Error(`Model "${model}" unavailable. Try gemini-3.8-flash in Settings.`);
-        throw new Error(`Gemini error (${res.status}): ${msg}`);
+        throw new Error(`DOBI error (${res.status}): ${msg}`);
       }
 
-      const text = (data?.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('\n').trim();
-      if (!text) throw new Error('Gemini returned an empty response. Try again.');
-      return expectJson ? safeParseJson(text) : text;
+      const cand = data?.candidates?.[0] || {};
+      const text = (cand?.content?.parts || []).map(p => p.text || '').join('\n').trim();
+      if (!text) throw new Error('DOBI returned an empty response. Try again.');
+      const parsed = expectJson ? safeParseJson(text) : text;
+      if (returnRawMeta) {
+        return { parsed, text, grounding: cand?.groundingMetadata || null };
+      }
+      return parsed;
     }
 
     function safeParseJson(text) {
@@ -3374,6 +4101,7 @@ ${p.blueprint}`;
       item.lastWorn = new Date().toISOString().slice(0, 10);
       item.updatedAt = Date.now();
       await persistItems(); renderItemModalContent(); renderCloset();
+      recordDobiSignal('wear_item', `Wore ${item.name} (${item.color || ''} ${item.category})`, 1, { id: item.id, color: item.color, category: item.category });
       showToast(`Logged wear for ${item.name} (${item.wearCount}×)`);
     }
 
@@ -3663,6 +4391,7 @@ ${categoryHint}`;
       let slot = state.outfitSlots.find(s => s.category === item.category && !s.held) || state.outfitSlots.find(s => s.category === item.category);
       if (!slot) { slot = { slotId: 's_' + Date.now(), category: item.category, itemId: item.id, held: true }; state.outfitSlots.push(slot); }
       else { slot.itemId = item.id; slot.held = true; }
+      recordDobiSignal('hold_piece', `Chose ${item.name} (${item.color || ''} ${item.category}) as an anchor piece`, 1, { id: item.id });
       switchView('style'); renderOutfitSlots(); showToast(`Held ${item.name}`);
     }
 
@@ -3681,7 +4410,16 @@ ${categoryHint}`;
 
     function changeSlotItem(slotId, newItemId) {
       const slot = state.outfitSlots.find(s => s.slotId === slotId); if (!slot) return;
-      slot.itemId = newItemId || null; if (!slot.itemId) slot.held = false; renderOutfitSlots();
+      const prevId = slot.itemId;
+      slot.itemId = newItemId || null; if (!slot.itemId) slot.held = false;
+      if (state.studioMode === 'ai' && state.generatedLooks.length && prevId && newItemId && prevId !== newItemId) {
+        const oldIt = state.items.find(i => i.id === prevId);
+        const newIt = state.items.find(i => i.id === newItemId);
+        if (oldIt && newIt) {
+          recordDobiSignal('swap_piece', `Preferred ${newIt.name} (${newIt.color}) over DOBI's pick ${oldIt.name} (${oldIt.color}) in ${slot.category}`, -1, { replaced: oldIt.id, chosen: newIt.id });
+        }
+      }
+      renderOutfitSlots();
     }
 
     function getCandidatesForSlot(category) {
@@ -3781,7 +4519,7 @@ ${categoryHint}`;
       const dockBtn = document.getElementById('dockPrimaryBtn');
       btn.disabled = true; btn.textContent = 'COMPOSING...';
       if (dockBtn && state.studioMode === 'ai') { dockBtn.disabled = true; dockBtn.textContent = 'COMPOSING...'; }
-      status.textContent = 'THE ATELIER IS COMPOSING YOUR LOOKS...';
+      status.textContent = 'DOBI IS COMPOSING YOUR LOOKS...';
 
       const skipLaundry = document.getElementById('optSkipLaundry').checked;
       const useWeather = document.getElementById('optUseWeather').checked && state.liveWeather;
@@ -3794,6 +4532,7 @@ ${categoryHint}`;
         .map(s => { const it = state.items.find(x => x.id === s.itemId); return it ? `${it.id} (${it.category}: ${it.name})` : null; }).filter(Boolean);
       const goldExamples = state.lookbook.slice(0, 4).map(lb => `${lb.title}: [${lb.itemIds.join(', ')}]`).join('\n');
       const pinBrain = usePinterest ? buildPinterestBrainContext() : '';
+      const memBrain = buildDobiMemoryContext();
 
       const systemText = `You are an elite minimalist haute-couture menswear stylist.
 ${buildClientProfileText()}
@@ -3803,7 +4542,7 @@ ${state.dna.constitution}
 
 HARD NO'S & CLIENT REJECTIONS:
 ${state.dna.avoid}
-${pinBrain ? '\n' + pinBrain + '\n' : ''}
+${pinBrain ? '\n' + pinBrain + '\n' : ''}${memBrain ? '\n' + memBrain + '\n' : ''}
 ${goldExamples ? `SAVED FAVORITE LOOKS:\n${goldExamples}\n` : ''}
 Use ONLY exact item IDs from the provided wardrobe catalog JSON. Prioritize colors that flatter the client's undertone/complexion and cuts that flatter his height, weight, and build described above.`;
 
@@ -3872,7 +4611,8 @@ Return ONLY valid JSON with up to 3 distinct looks:
       const reason = prompt('What felt off about this pairing? Your note will be preserved in your House Codes.\n\nExample: "Do not pair espresso trousers with black Chelsea boots"');
       if (!reason || !reason.trim()) return;
       state.dna.avoid = (state.dna.avoid ? state.dna.avoid.trim() + '\n' : '') + `- Learned refinement: ${reason.trim()}`;
-      await persistDNA(); showToast('Refinement added to House Codes.');
+      await recordDobiSignal('decline_look', `Disliked look: ${reason.trim()}`, -2, { explicitDislike: reason.trim() });
+      await persistDNA(); showToast('Refinement added to DOBI Memory & House Codes.');
       if (state.generatedLooks.length > 1) cycleLook(1);
     }
 
@@ -3887,7 +4627,7 @@ Return ONLY valid JSON with up to 3 distinct looks:
 
       const systemText = `You are a blunt, high-taste menswear editor reviewing a client's manually assembled outfit.
 ${buildClientProfileText()}
-STYLE CONSTITUTION:\n${state.dna.constitution}\nAVOID:\n${state.dna.avoid}${buildPinterestBrainContext() ? '\n\n' + buildPinterestBrainContext() : ''}`;
+STYLE CONSTITUTION:\n${state.dna.constitution}\nAVOID:\n${state.dna.avoid}${buildPinterestBrainContext() ? '\n\n' + buildPinterestBrainContext() : ''}${buildDobiMemoryContext() ? '\n\n' + buildDobiMemoryContext() : ''}`;
 
       const prompt = `SELECTED OUTFIT:
 ${JSON.stringify(selected.map(i => ({ id: i.id, category: i.category, name: i.name, color: i.color, fabric: i.fabric, fit: i.fit, formality: i.formality })))}
@@ -3939,8 +4679,10 @@ Return ONLY valid JSON:
         id: 'lb_' + Date.now(), title,
         occasion: document.getElementById('saveLookOccasion').value.trim() || 'Editorial Archive',
         notes: document.getElementById('saveLookNotes').value.trim(),
-        itemIds: ids, wearCount: 0, lastWorn: null, createdAt: new Date().toISOString().slice(0, 10), updatedAt: Date.now()
+        itemIds: ids, wearCount: 0, lastWorn: null, createdAt: new Date().toISOString().slice(0, 10), createdTs: Date.now(), updatedAt: Date.now()
       });
+      const pieceNames = ids.map(id => state.items.find(i => i.id === id)).filter(Boolean).map(i => `${i.color || ''} ${i.name}`).join(' + ');
+      recordDobiSignal('save_look', `Loved & archived look "${title}": ${pieceNames}`, 2, { title, itemIds: ids });
       await persistLookbook(); updateNavBadges(); closeModal('saveLookModal'); showToast(`Saved "${title}"`);
     }
 
@@ -3956,6 +4698,7 @@ Return ONLY valid JSON:
       const today = new Date().toISOString().slice(0, 10);
       lb.wearCount = (lb.wearCount || 0) + 1; lb.lastWorn = today; lb.updatedAt = Date.now();
       lb.itemIds.forEach(id => { const it = state.items.find(x => x.id === id); if (it) { it.wearCount = (it.wearCount || 0) + 1; it.lastWorn = today; it.updatedAt = Date.now(); } });
+      recordDobiSignal('wear_look', `Wore saved look "${lb.title}" (${lb.occasion || ''})`, 2, { lookId: lb.id });
       await persistLookbook(); await persistItems(); renderLookbook(); showToast(`Wore "${lb.title}" (${lb.wearCount}×)`);
     }
 
@@ -3972,6 +4715,8 @@ Return ONLY valid JSON:
 
     async function deleteSavedLook(lookId) {
       if (!confirm('Remove this look from Lookbook?')) return;
+      const removedLb = state.lookbook.find(l => l.id === lookId);
+      if (removedLb) recordDobiSignal('delete_look', `Removed look "${removedLb.title}" from Lookbook`, -1);
       state.lookbook = state.lookbook.filter(l => l.id !== lookId);
       state.deletedIds.lookbook[lookId] = Date.now();
       await Promise.all([persistLookbook(), persistDeletedIds()]); updateNavBadges(); renderLookbook();
@@ -3995,7 +4740,15 @@ Return ONLY valid JSON:
         container.innerHTML = `<div class="empty-state"><h3>Your Lookbook Awaits</h3><p>Compose a signature silhouette in the Atelier and preserve it here for effortless dressing.</p><button class="btn btn-primary btn-sm" onclick="switchView('style')">ENTER THE ATELIER</button></div>`;
         return;
       }
-      container.innerHTML = `<div class="lookbook-grid">` + state.lookbook.map(lb => {
+      const getLookTs = (lb) => {
+        if (Number(lb.createdTs) > 0) return Number(lb.createdTs);
+        const m = String(lb.id || '').match(/(\d{10,})/);
+        if (m) return Number(m[1]);
+        const parsed = Date.parse(lb.createdAt || '');
+        return Number.isFinite(parsed) ? parsed : 0;
+      };
+      const sortedLooks = state.lookbook.slice().sort((a, b) => getLookTs(b) - getLookTs(a));
+      container.innerHTML = `<div class="lookbook-grid">` + sortedLooks.map(lb => {
         const pieces = lb.itemIds.map(id => state.items.find(i => i.id === id)).filter(Boolean);
         return `
           <article class="lb-card">
@@ -4037,7 +4790,7 @@ Return ONLY valid JSON:
 
       const systemText = `You are a precision luxury travel stylist building a smart, re-wearable travel wardrobe tailored to the client's exact luggage capacity.
 ${buildClientProfileText()}
-STYLE CONSTITUTION:\n${state.dna.constitution}\nAVOID:\n${state.dna.avoid}${buildPinterestBrainContext() ? '\n\n' + buildPinterestBrainContext() : ''}\nUse ONLY exact item IDs from the provided catalog JSON.`;
+STYLE CONSTITUTION:\n${state.dna.constitution}\nAVOID:\n${state.dna.avoid}${buildPinterestBrainContext() ? '\n\n' + buildPinterestBrainContext() : ''}${buildDobiMemoryContext() ? '\n\n' + buildDobiMemoryContext() : ''}\nUse ONLY exact item IDs from the provided catalog JSON.`;
 
       const userPrompt = `TRIP: ${where} (${leave || 'Flexible'} to ${ret || 'Flexible'}, ${daysCount} days) | Weather: ${weather || 'Moderate'} | Bags Taken (${selectedBags.length}): ${bag} | Workouts: ${workouts} | Plans: ${plans || 'City exploration, casual dining, one dressy evening'}
 WARDROBE CATALOG: ${JSON.stringify(buildCatalogSummary(false))}
@@ -4176,7 +4929,7 @@ STYLE CONSTITUTION:
 ${state.dna.constitution}
 AVOID:
 ${state.dna.avoid}
-${buildPinterestBrainContext() ? '\n' + buildPinterestBrainContext() + '\n' : ''}
+${buildPinterestBrainContext() ? '\n' + buildPinterestBrainContext() + '\n' : ''}${buildDobiMemoryContext() ? '\n' + buildDobiMemoryContext() + '\n' : ''}
 Use ONLY exact item IDs from the client's existing wardrobe JSON when citing overlaps or unlocked outfits.`;
 
       const prompt = `EVALUATE THIS CANDIDATE PURCHASE IMAGE (first attached image${attachPortrait ? '; second image is the client reference portrait' : ''}).
@@ -4337,6 +5090,7 @@ Be candid: if it duplicates what they already own or clashes with their warm-oli
       }));
       await persistItems();
       updateNavBadges();
+      recordDobiSignal('acquire_piece', `Acquired ${d.color || ''} ${d.name || cat} (${d.brand || ''}) via Buying Advisor`, 2, { id: newId });
       showToast(`Added as ${newId} to ${cat}!`);
       openItemModal(newId);
     }
@@ -4482,31 +5236,476 @@ Be candid: if it duplicates what they already own or clashes with their warm-oli
           </div>`;
       }).join('');
 
-      // 4. Cached AI Gap Audit Report
-      if (state.gapReport) renderGapAuditReport(state.gapReport);
+      // 4. All Saved Gap Audit Reports (Descending)
+      renderGapAuditReport();
+    }
+
+    const DOBI_OUTLET_CATALOG = [
+      { key: 'zara', label: 'Zara India', domains: ['zara.com'], buildSearch: q => `https://www.zara.com/in/en/search?searchTerm=${encodeURIComponent(q)}&section=MAN` },
+      { key: 'hm', label: 'H&M India', domains: ['hm.com', 'www2.hm.com'], buildSearch: q => `https://www2.hm.com/en_in/search-results.html?q=${encodeURIComponent(q)}` },
+      { key: 'ms', label: 'Marks & Spencer', domains: ['marksandspencer.in', 'marksandspencer.com'], buildSearch: q => `https://www.marksandspencer.in/search?q=${encodeURIComponent(q)}` },
+      { key: 'pantaloons', label: 'Pantaloons', domains: ['pantaloons.com'], buildSearch: q => `https://www.pantaloons.com/search?q=${encodeURIComponent(q)}` },
+      { key: 'decathlon', label: 'Decathlon India', domains: ['decathlon.in'], buildSearch: q => `https://www.decathlon.in/search?query=${encodeURIComponent(q)}` },
+      { key: 'bsc', label: 'Bombay Shirt Company', domains: ['bombayshirtcompany.com'], buildSearch: q => `https://www.bombayshirtcompany.com/search?q=${encodeURIComponent(q)}` },
+      { key: 'uniqlo', label: 'Uniqlo India', domains: ['uniqlo.com'], buildSearch: q => `https://www.uniqlo.com/in/en/search/?q=${encodeURIComponent(q)}` },
+      { key: 'westside', label: 'Westside', domains: ['westside.com'], buildSearch: q => `https://www.westside.com/search?q=${encodeURIComponent(q)}` },
+      { key: 'massimodutti', label: 'Massimo Dutti', domains: ['massimodutti.com'], buildSearch: q => `https://www.massimodutti.com/in/search?query=${encodeURIComponent(q)}` },
+      { key: 'tatacliq', label: 'Tata CLiQ Luxury', domains: ['luxury.tatacliq.com', 'tatacliq.com'], buildSearch: q => `https://luxury.tatacliq.com/search/?text=${encodeURIComponent(q)}` },
+      { key: 'ajio', label: 'AJIO Luxe', domains: ['luxe.ajio.com', 'ajio.com'], buildSearch: q => `https://luxe.ajio.com/search/?text=${encodeURIComponent(q)}` },
+      { key: 'shoppersstop', label: 'Shoppers Stop', domains: ['shoppersstop.com'], buildSearch: q => `https://www.shoppersstop.com/search?q=${encodeURIComponent(q)}` },
+      { key: 'sephora', label: 'Sephora India', domains: ['sephora.in', 'sephora.nnnow.com'], buildSearch: q => `https://sephora.in/search?q=${encodeURIComponent(q)}` },
+      { key: 'myntra', label: 'Myntra', domains: ['myntra.com'], buildSearch: q => `https://www.myntra.com/${encodeURIComponent(q.replace(/\s+/g, '-').toLowerCase())}` }
+    ];
+
+    const DOBI_SHOP_IMAGE_CACHE = new Map();
+
+    function extractHostFromUrl(rawUrl) {
+      try {
+        const safe = /^https?:\/\//i.test(rawUrl) ? rawUrl : 'https://' + rawUrl;
+        return new URL(safe).hostname.replace(/^www\./i, '').toLowerCase();
+      } catch (_) {
+        return '';
+      }
+    }
+
+    function normalizeCustomStores(list) {
+      if (!Array.isArray(list) || !list.length) return DEFAULT_CUSTOM_STORES.map(s => ({ ...s }));
+      const out = [];
+      const seen = new Set();
+      for (const s of list) {
+        if (!s) continue;
+        const name = String(s.name || '').trim();
+        let url = String(s.url || '').trim();
+        if (!name && !url) continue;
+        if (url && !/^https?:\/\//i.test(url)) url = 'https://' + url;
+        const key = (extractHostFromUrl(url) || name.toLowerCase());
+        if (seen.has(key)) continue;
+        seen.add(key);
+        out.push({
+          id: s.id || ('st_' + Date.now() + '_' + Math.random().toString(16).slice(2, 6)),
+          name: name || extractHostFromUrl(url) || 'Store',
+          url
+        });
+      }
+      return out.length ? out : DEFAULT_CUSTOM_STORES.map(s => ({ ...s }));
+    }
+
+    function getActiveCustomStores() {
+      return normalizeCustomStores(state.settings.customStores).filter(s => s.name || s.url);
+    }
+
+    function renderCustomStoresTable() {
+      const container = document.getElementById('customStoresContainer');
+      if (!container) return;
+      const stores = getActiveCustomStores();
+      container.innerHTML = stores.map((st, idx) => `
+        <div class="store-row" data-store-id="${esc(st.id)}">
+          <input type="text" class="field-input store-name-inp" value="${esc(st.name)}" placeholder="Website name (e.g. Zara India)" onchange="readCustomStoresFromDom(true)" />
+          <input type="url" class="field-input store-url-inp" value="${esc(st.url)}" placeholder="https://www.example.com/" onchange="readCustomStoresFromDom(true)" />
+          <button type="button" class="store-row-del" title="Remove website" onclick="removeCustomStoreRow(${idx})">&times;</button>
+        </div>`).join('');
+    }
+
+    function readCustomStoresFromDom(persistNow = false) {
+      const container = document.getElementById('customStoresContainer');
+      if (!container) return getActiveCustomStores();
+      const rows = Array.from(container.querySelectorAll('.store-row'));
+      const list = [];
+      rows.forEach((row, idx) => {
+        const name = (row.querySelector('.store-name-inp')?.value || '').trim();
+        let url = (row.querySelector('.store-url-inp')?.value || '').trim();
+        if (!name && !url) return;
+        if (url && !/^https?:\/\//i.test(url)) url = 'https://' + url;
+        list.push({ id: row.getAttribute('data-store-id') || ('st_' + Date.now() + '_' + idx), name: name || extractHostFromUrl(url), url });
+      });
+      state.settings.customStores = list.length ? list : DEFAULT_CUSTOM_STORES.map(s => ({ ...s }));
+      state.settings.preferredStores = state.settings.customStores.map(s => s.name).join(', ');
+      if (persistNow) {
+        state.metaUpdatedAt.brand = Date.now();
+        saveLocalSettings();
+        persistMetaTimestamps().catch(() => {});
+      }
+      return state.settings.customStores;
+    }
+
+    function addCustomStoreRow() {
+      const container = document.getElementById('customStoresContainer');
+      if (!container) return;
+      const newId = 'st_' + Date.now() + '_' + Math.random().toString(16).slice(2, 5);
+      const row = document.createElement('div');
+      row.className = 'store-row';
+      row.setAttribute('data-store-id', newId);
+      const idx = container.querySelectorAll('.store-row').length;
+      row.innerHTML = `
+        <input type="text" class="field-input store-name-inp" value="" placeholder="Website name (e.g. Uniqlo India)" onchange="readCustomStoresFromDom(true)" />
+        <input type="url" class="field-input store-url-inp" value="" placeholder="https://www.uniqlo.com/in/" onchange="readCustomStoresFromDom(true)" />
+        <button type="button" class="store-row-del" title="Remove website" onclick="removeCustomStoreRow(${idx})">&times;</button>`;
+      container.appendChild(row);
+      row.querySelector('.store-name-inp')?.focus();
+    }
+
+    function removeCustomStoreRow(idx) {
+      const container = document.getElementById('customStoresContainer');
+      if (!container) return;
+      const rows = Array.from(container.querySelectorAll('.store-row'));
+      if (rows[idx]) rows[idx].remove();
+      readCustomStoresFromDom(true);
+      renderCustomStoresTable();
+      showToast('Website removed from DOBI list.');
+    }
+
+    function buildSearchUrlForCustomStore(store, query) {
+      const matched = matchKnownOutlet(store.url || store.name);
+      if (matched) return matched.buildSearch(query);
+      const host = extractHostFromUrl(store.url);
+      if (host) return `https://www.google.com/search?q=${encodeURIComponent(`site:${host} ${query}`)}`;
+      return store.url || `https://www.google.com/search?tbm=shop&q=${encodeURIComponent(`${query} ${store.name || ''}`)}`;
+    }
+
+    function matchKnownOutlet(nameOrUrl) {
+      const s = String(nameOrUrl || '').toLowerCase();
+      for (const o of DOBI_OUTLET_CATALOG) {
+        if (o.domains.some(d => s.includes(d))) return o;
+        if (s.includes(o.label.toLowerCase()) || s.includes(o.key)) return o;
+      }
+      if (s.includes('m&s') || s.includes('mark & spencer') || s.includes('marks and spencer')) return DOBI_OUTLET_CATALOG[2];
+      if (s.includes('h&m')) return DOBI_OUTLET_CATALOG[1];
+      if (s.includes('bombay shirt')) return DOBI_OUTLET_CATALOG[5];
+      return null;
+    }
+
+    function matchUserOrTrustedStore(nameOrUrl) {
+      const s = String(nameOrUrl || '').toLowerCase();
+      const custom = getActiveCustomStores();
+      for (const st of custom) {
+        const host = extractHostFromUrl(st.url);
+        if ((host && s.includes(host)) || (st.name && s.includes(st.name.toLowerCase()))) {
+          return { name: st.name, url: st.url, host, isUserPrimary: true };
+        }
+      }
+      const known = matchKnownOutlet(nameOrUrl);
+      if (known) return { name: known.label, url: `https://${known.domains[0]}/`, host: known.domains[0], isUserPrimary: false };
+      return null;
+    }
+
+    function isTrustedProductUrl(urlStr) {
+      try {
+        const u = new URL(urlStr);
+        if (!/^https?:$/.test(u.protocol)) return false;
+        const host = u.hostname.replace(/^www\./i, '').toLowerCase();
+        const customHosts = getActiveCustomStores().map(st => extractHostFromUrl(st.url)).filter(Boolean);
+        if (customHosts.some(h => host === h || host.endsWith('.' + h) || h.endsWith('.' + host))) return true;
+        return DOBI_OUTLET_CATALOG.some(o => o.domains.some(d => host === d || host.endsWith('.' + d)));
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function buildDobiRetailPolicyText() {
+      const stores = getActiveCustomStores();
+      const lines = stores.map(s => `  - ${s.name}: ${s.url || '(search official site)'}`).join('\n');
+      return `DOBI AUTHENTIC RETAIL & SOURCING POLICY (CLIENT'S APPROVED WEBSITES):
+The client has explicitly configured these websites in Settings → House Intelligence. ALWAYS browse and prioritize these exact websites first:
+${lines}
+- Credibility & Authenticity Gate (NON-NEGOTIABLE):
+  * ONLY return links from the client's approved websites above (or official Tier-1 authentic retailers such as Uniqlo India, Massimo Dutti India, Westside, Tata CLiQ Luxury, AJIO Luxe, Shoppers Stop, Sephora India ONLY if none of the client's websites carry that category).
+  * NEVER suggest unverified third-party sellers, unknown Instagram shops, drop-shipping clones, or grey-market discounters.`;
+    }
+
+    function inferSwatchHexFromName(colorText) {
+      const t = String(colorText || '').toLowerCase();
+      const map = [
+        [/warm ivory|ivory|off-white|ecru/, '#F2ECE1'],
+        [/cream|oatmeal/, '#E8DEC8'],
+        [/crisp white|pure white|white/, '#F9F9F7'],
+        [/ice blue|powder blue|sky blue|light blue/, '#CFE0EE'],
+        [/midnight navy|deep navy|navy/, '#1B2538'],
+        [/charcoal|anthracite|graphite/, '#383B3E'],
+        [/slate grey|heather grey|grey|gray/, '#6E7175'],
+        [/matte black|jet black|black/, '#161616'],
+        [/espresso|dark brown|chocolate/, '#3E2B22'],
+        [/cognac|chestnut|tan|camel/, '#9B653B'],
+        [/olive|moss|forest|emerald|dark green|sage/, '#354A38'],
+        [/oxblood|burgundy|wine|maroon/, '#5A1F28'],
+        [/stone|taupe|sand|khaki|beige/, '#C6B9A6'],
+        [/mustard|ochre/, '#B58932'],
+        [/rust|terracotta/, '#9E4B33'],
+        [/gold|brass/, '#B8964E'],
+        [/silver|gunmetal/, '#84888C']
+      ];
+      for (const [rx, hex] of map) { if (rx.test(t)) return hex; }
+      return '#8B857C';
+    }
+
+    function getGapColorSwatches(g) {
+      if (Array.isArray(g.colorSwatches) && g.colorSwatches.length) {
+        return g.colorSwatches
+          .filter(c => c && (c.name || c.hex))
+          .slice(0, 3)
+          .map(c => ({
+            name: String(c.name || g.recommendedColor || 'Neutral').trim(),
+            hex: /^#[0-9a-fA-F]{6}$/.test(c.hex || '') ? c.hex : inferSwatchHexFromName(c.name || g.recommendedColor)
+          }));
+      }
+      const parts = String(g.recommendedColor || 'Neutral').split(/[/,|]/).map(s => s.trim()).filter(Boolean).slice(0, 2);
+      return parts.map(name => ({ name, hex: inferSwatchHexFromName(name) }));
+    }
+
+    function buildDefaultShopOptionsForGap(g) {
+      const stores = getActiveCustomStores();
+      const q = `${g.recommendedColor ? g.recommendedColor.split(/[/,]/)[0].trim() + ' ' : ''}${g.item || ''}`.trim();
+      const itemText = `${g.item || ''} ${g.category || ''} ${g.recommendedCutFabric || ''}`.toLowerCase();
+      const scored = stores.map((st, i) => {
+        const nm = (st.name + ' ' + st.url).toLowerCase();
+        let sc = 10 - i * 0.1;
+        if (/shirt|poplin|oxford|collar/.test(itemText) && /bombay|spencer|zara|h&m/.test(nm)) sc += 8;
+        if (/hik|trek|trail|outdoor|fleece|shell|gym|athletic/.test(itemText) && /decathlon/.test(nm)) sc += 12;
+        if (/trouser|blazer|knit|polo|overshirt|jacket|boot|loafer/.test(itemText) && /zara|spencer|h&m|pantaloons|uniqlo|massimo/.test(nm)) sc += 6;
+        return { st, sc };
+      }).sort((a, b) => b.sc - a.sc).slice(0, 4);
+
+      return scored.map(({ st }) => ({
+        store: st.name,
+        title: g.item || 'Recommended Piece',
+        url: buildSearchUrlForCustomStore(st, q),
+        searchQuery: q,
+        imageUrl: '',
+        isLiveProduct: false,
+        approxPrice: ''
+      }));
+    }
+
+    function getGapShopOptions(g) {
+      if (Array.isArray(g.shopOptions) && g.shopOptions.length) {
+        return g.shopOptions.map(opt => {
+          const matched = matchUserOrTrustedStore(opt.url || opt.store);
+          const q = opt.searchQuery || `${g.recommendedColor ? g.recommendedColor.split(/[/,]/)[0].trim() + ' ' : ''}${opt.title || g.item || ''}`.trim();
+          const hasTrustedLiveUrl = opt.url && isTrustedProductUrl(opt.url);
+          const fallbackUrl = matched ? buildSearchUrlForCustomStore(matched, q) : `https://www.google.com/search?tbm=shop&q=${encodeURIComponent(q + ' ' + (opt.store || '') + ' India')}`;
+          return {
+            store: opt.store || (matched ? matched.name : 'Official Store'),
+            title: opt.title || opt.productTitle || g.item || 'Recommended Piece',
+            url: hasTrustedLiveUrl ? opt.url : fallbackUrl,
+            searchQuery: q,
+            imageUrl: opt.imageUrl || '',
+            isLiveProduct: !!(hasTrustedLiveUrl && opt.isLiveProduct),
+            approxPrice: opt.approxPrice || ''
+          };
+        }).slice(0, 4);
+      }
+      return buildDefaultShopOptionsForGap(g);
+    }
+
+    async function hydrateGapShopImages(rootEl) {
+      if (!rootEl) return;
+      const cards = rootEl.querySelectorAll('.gap-shop-card[data-live-url]');
+      for (const card of cards) {
+        const url = card.getAttribute('data-live-url');
+        const mediaEl = card.querySelector('.gap-shop-media');
+        if (!url || !mediaEl || mediaEl.querySelector('img')) continue;
+
+        if (DOBI_SHOP_IMAGE_CACHE.has(url)) {
+          const cached = DOBI_SHOP_IMAGE_CACHE.get(url);
+          if (cached) applyShopThumbToMedia(mediaEl, cached, card.getAttribute('data-title') || '');
+          continue;
+        }
+        DOBI_SHOP_IMAGE_CACHE.set(url, null);
+        (async () => {
+          try {
+            const res = await fetch(`https://api.microlink.io/?url=${encodeURIComponent(url)}`);
+            if (!res.ok) return;
+            const json = await res.json();
+            const rawImg = json?.data?.image?.url;
+            if (!rawImg || /logo|favicon|sprite|placeholder|icon/i.test(rawImg)) return;
+            const cleanImg = rawImg.replace(/^https?:\/\//i, '');
+            const proxied = `https://images.weserv.nl/?url=${encodeURIComponent(cleanImg)}&w=260&output=webp&q=78`;
+            DOBI_SHOP_IMAGE_CACHE.set(url, proxied);
+            applyShopThumbToMedia(mediaEl, proxied, card.getAttribute('data-title') || '');
+          } catch (_) {}
+        })();
+      }
+    }
+
+    function applyShopThumbToMedia(mediaEl, imgSrc, altText) {
+      if (!mediaEl || !imgSrc) return;
+      const testImg = new Image();
+      testImg.onload = () => {
+        if (testImg.naturalWidth < 60 || testImg.naturalHeight < 60) return;
+        const badge = mediaEl.querySelector('.gap-shop-badge');
+        const badgeHtml = badge ? badge.outerHTML : '';
+        mediaEl.innerHTML = `${badgeHtml}<img src="${esc(imgSrc)}" alt="${esc(altText)}" loading="lazy" />`;
+      };
+      testImg.src = imgSrc;
+    }
+
+    function setAuditPhaseStatus(show, text = '', allowStop = false) {
+      const bar = document.getElementById('auditPhaseBar');
+      const txt = document.getElementById('auditPhaseText');
+      const stopBtn = document.getElementById('stopAuditBrowseBtn');
+      if (!bar) return;
+      bar.classList.toggle('show', !!show);
+      if (txt && text) txt.textContent = text;
+      if (stopBtn) stopBtn.style.display = allowStop ? 'inline-flex' : 'none';
+    }
+
+    function stopAuditBrowsing() {
+      state.stopAuditBrowseRequested = true;
+      setAuditPhaseStatus(true, 'STOPPING AFTER CURRENT SEARCH...', false);
+    }
+
+    function trackShopLinkClick(storeName, itemTitle) {
+      recordDobiSignal('click_shop_link', `Explored "${itemTitle}" at ${storeName}`, 1, { store: storeName, item: itemTitle });
+    }
+
+    async function sourceLiveProductsForGap(auditId, gapIdx, silent = false) {
+      const rep = state.gapReports.find(r => r.id === auditId) || state.gapReports[0];
+      if (!rep || !Array.isArray(rep.topGaps) || !rep.topGaps[gapIdx]) return;
+      const g = rep.topGaps[gapIdx];
+      const btnId = `sourceGapBtn_${rep.id}_${gapIdx}`;
+      const btn = document.getElementById(btnId);
+      if (btn) { btn.disabled = true; btn.textContent = 'DOBI BROWSING...'; }
+
+      const swatches = getGapColorSwatches(g);
+      const colorNames = swatches.map(s => s.name).join(' / ');
+      const stores = getActiveCustomStores();
+      const siteList = stores.map(s => `${s.name} (${s.url})`).join(', ');
+
+      const prompt = `You are DOBI, a discerning luxury menswear shopping researcher.
+PHASE 2 — BROWSE APPROVED WEBSITES FOR THIS ALREADY-PROPOSED WARDROBE GAP:
+- Garment: ${g.item}
+- Category: ${g.category}
+- Target Color(s): ${colorNames || g.recommendedColor}
+- Fit & Fabric Spec: ${g.recommendedCutFabric}
+
+${buildDobiRetailPolicyText()}
+
+Use Google Search to browse and find 3 to 4 REAL, currently available authentic men's product pages specifically across the client's saved websites: ${siteList}.
+Return ONLY valid JSON (no markdown fences):
+{
+  "colorSwatches": [
+    { "name": "Exact shade name", "hex": "#HEXCODE" }
+  ],
+  "shopOptions": [
+    {
+      "store": "Exact store name from the client's approved list",
+      "title": "Exact product title found on that website",
+      "url": "Exact verified https:// product URL from Google Search results",
+      "searchQuery": "Clean 4-word search query fallback",
+      "approxPrice": "e.g. ₹3,990"
+    }
+  ]
+}`;
+
+      try {
+        const { parsed, grounding } = await callGemini({
+          parts: [{ text: prompt }],
+          expectJson: true,
+          useGoogleSearch: true,
+          returnRawMeta: true
+        });
+
+        const groundedLinks = [];
+        const chunks = grounding?.groundingChunks || [];
+        chunks.forEach(ch => {
+          const uri = ch?.web?.uri;
+          const title = ch?.web?.title || '';
+          if (uri && isTrustedProductUrl(uri)) {
+            const matched = matchUserOrTrustedStore(uri);
+            groundedLinks.push({
+              store: matched ? matched.name : 'Verified Store',
+              title: title || g.item,
+              url: uri,
+              isLiveProduct: true
+            });
+          }
+        });
+
+        if (Array.isArray(parsed?.colorSwatches) && parsed.colorSwatches.length) {
+          g.colorSwatches = parsed.colorSwatches.slice(0, 3);
+        }
+
+        const aiOptions = Array.isArray(parsed?.shopOptions) ? parsed.shopOptions : [];
+        const vetted = [];
+        const seenStores = new Set();
+
+        for (const opt of aiOptions) {
+          const matched = matchUserOrTrustedStore(opt.url || opt.store);
+          if (!matched) continue;
+          const liveOk = opt.url && isTrustedProductUrl(opt.url);
+          const q = opt.searchQuery || `${swatches[0]?.name || ''} ${opt.title || g.item}`.trim();
+          const storeKey = (matched.host || matched.name).toLowerCase();
+          vetted.push({
+            store: matched.name,
+            title: opt.title || g.item,
+            url: liveOk ? opt.url : buildSearchUrlForCustomStore(matched, q),
+            searchQuery: q,
+            approxPrice: opt.approxPrice || '',
+            isLiveProduct: !!liveOk
+          });
+          seenStores.add(storeKey);
+          if (vetted.length >= 4) break;
+        }
+
+        for (const gl of groundedLinks) {
+          if (vetted.length >= 4) break;
+          const matched = matchUserOrTrustedStore(gl.url);
+          const storeKey = matched ? (matched.host || matched.name).toLowerCase() : gl.url;
+          if (matched && !seenStores.has(storeKey)) {
+            vetted.push({ ...gl, searchQuery: g.item, approxPrice: '' });
+            seenStores.add(storeKey);
+          }
+        }
+
+        if (vetted.length) {
+          g.shopOptions = vetted;
+          g.liveSourcedAt = new Date().toLocaleDateString();
+          rep.updatedAt = Date.now();
+          await persistGapReport();
+          renderGapAuditReport();
+          if (!silent) showToast(`DOBI found ${vetted.length} verified matches across your outlets.`);
+        } else if (!silent) {
+          showToast('Using direct search links on your saved websites.');
+        }
+      } catch (err) {
+        if (!silent) showToast(`Live browse unavailable (${err.message}). Using direct outlet links.`);
+      } finally {
+        const b = document.getElementById(btnId);
+        if (b) { b.disabled = false; b.textContent = 'REFRESH LIVE LINKS'; }
+      }
+    }
+
+    async function deleteGapAudit(auditId) {
+      if (!confirm('Remove this audit from your Gap Analyzer archive?')) return;
+      state.gapReports = state.gapReports.filter(r => r.id !== auditId);
+      if (!state.deletedIds.gapReports) state.deletedIds.gapReports = {};
+      state.deletedIds.gapReports[auditId] = Date.now();
+      await Promise.all([persistGapReport(), persistDeletedIds()]);
+      renderGapAuditReport();
+      showToast('Audit removed.');
     }
 
     async function runGapAudit() {
       if (state.items.length < 2) { showToast('Add more clothes before running a gap audit.'); return; }
       const btn = document.getElementById('runGapAuditBtn');
-      const content = document.getElementById('radarAiContent');
-      btn.disabled = true; btn.textContent = 'STUDYING COLLECTION...';
-      content.innerHTML = `<div class="empty-state" style="padding:36px 20px;"><h3>Studying Your Collection...</h3><p>Reviewing all ${state.items.length} pieces against your complexion, proportions, and House Codes.</p></div>`;
+      btn.disabled = true; btn.textContent = 'PHASE 1: ANALYZING...';
+      state.stopAuditBrowseRequested = false;
+      setAuditPhaseStatus(true, `PHASE 1 OF 2 · DOBI IS ANALYZING ALL ${state.items.length} PIECES TO PROPOSE STRATEGIC GAPS...`, false);
 
-      const systemText = `You are a master bespoke wardrobe architect auditing a private client's closet for strategic gaps, color harmony, and outfit-multiplying leverage.
+      // PHASE 1: PURE WARDROBE ANALYSIS (NO RETAIL BIAS)
+      const systemText = `You are DOBI, a master bespoke wardrobe architect auditing a private client's entire closet for strategic gaps, color harmony, and outfit-multiplying leverage.
 ${buildClientProfileText()}
 
 STYLE CONSTITUTION:
 ${state.dna.constitution}
 AVOID:
 ${state.dna.avoid}
-${buildPinterestBrainContext() ? '\n' + buildPinterestBrainContext() + '\n' : ''}
-Reference exact item IDs from the catalog JSON whenever citing pieces.`;
+${buildPinterestBrainContext() ? '\n' + buildPinterestBrainContext() + '\n' : ''}${buildDobiMemoryContext() ? '\n' + buildDobiMemoryContext() + '\n' : ''}
+Focus 100% on pure wardrobe strategy first—identify the exact missing garments, colors, and cuts that multiply the client's existing closet. Reference exact item IDs from the catalog JSON whenever citing pieces.`;
 
       const prompt = `CLIENT'S FULL WARDROBE ARCHIVE (${state.items.length} pieces):
 ${JSON.stringify(buildCatalogSummary(false))}
 
-Conduct a sharp, non-generic audit. Return ONLY valid JSON:
+PHASE 1 — Conduct a sharp, non-generic wardrobe audit and propose the 5 highest-leverage missing pieces (with exact flattering hex color swatches for his warm-olive skin and dark-hair contrast). Do NOT guess URLs yet—Phase 2 will browse the client's saved websites right after this. Return ONLY valid JSON:
 {
   "coherenceScore": "e.g. 7.8 / 10",
   "diagnosis": "2–3 crisp editorial sentences summarizing current strengths, color tilt, and biggest structural bottleneck.",
@@ -4514,9 +5713,13 @@ Conduct a sharp, non-generic audit. Return ONLY valid JSON:
   "topGaps": [
     {
       "rank": 1,
-      "item": "Specific high-leverage piece (e.g. 'Charcoal Flannel Pleated Trousers')",
+      "item": "Specific high-leverage piece (e.g. 'Warm Ivory Spread-Collar Cotton Dress Shirt')",
       "category": "Outerwear | Upper Wear | Bottom Wear | Shoes | Accessories | Fragrances",
       "recommendedColor": "Exact flattering color for warm-olive skin",
+      "colorSwatches": [
+        { "name": "Primary exact shade name (e.g. Warm Ivory)", "hex": "#F2ECE1" },
+        { "name": "Alternative flattering shade (e.g. Soft Ecru)", "hex": "#E7DFCE" }
+      ],
       "recommendedCutFabric": "Exact cut & fabric tailored for a 178 cm / 71 kg lean build",
       "why": "1–2 concrete sentences on how many outfits this unlocks.",
       "pairsWithIds": ["EXISTING_ID_1", "EXISTING_ID_2", "EXISTING_ID_3"]
@@ -4527,46 +5730,150 @@ Conduct a sharp, non-generic audit. Return ONLY valid JSON:
 
       try {
         const data = await callGemini({ systemText, parts: [{ text: prompt }], expectJson: true });
-        state.gapReport = { auditedAt: new Date().toLocaleString(), itemCount: state.items.length, ...data };
+        const now = Date.now();
+        const newAudit = {
+          id: 'audit_' + now,
+          createdTs: now,
+          updatedAt: now,
+          auditedAt: new Date(now).toLocaleString(),
+          itemCount: state.items.length,
+          ...data
+        };
+        state.gapReports.unshift(newAudit);
         await persistGapReport();
-        renderGapAuditReport(state.gapReport);
-        showToast('Collection audit complete.');
+        renderGapAuditReport();
+
+        // PHASE 2: ONLY AFTER PROPOSING THE GAPS, BROWSE THE USER'S SAVED WEBSITES
+        const gaps = Array.isArray(newAudit.topGaps) ? newAudit.topGaps : [];
+        const storeCount = getActiveCustomStores().length;
+        btn.textContent = 'PHASE 2: BROWSING...';
+        showToast(`Phase 1 complete. DOBI is now browsing your ${storeCount} saved websites...`);
+
+        for (let i = 0; i < gaps.length; i++) {
+          if (state.stopAuditBrowseRequested) break;
+          setAuditPhaseStatus(true, `PHASE 2 OF 2 · BROWSING YOUR ${storeCount} WEBSITES FOR GAP ${i + 1} OF ${gaps.length}: ${gaps[i].item}...`, true);
+          await sourceLiveProductsForGap(newAudit.id, i, true);
+          if (i < gaps.length - 1 && !state.stopAuditBrowseRequested) {
+            await new Promise(r => setTimeout(r, 1500));
+          }
+        }
+        setAuditPhaseStatus(false);
+        showToast('DOBI audit & outlet browsing complete!');
       } catch (err) {
-        content.innerHTML = `<div class="status-box show err">${esc(err.message)}</div>`;
-      } finally { btn.disabled = false; btn.textContent = 'COMMISSION AUDIT'; }
+        setAuditPhaseStatus(false);
+        showToast(err.message);
+      } finally {
+        btn.disabled = false; btn.textContent = 'COMMISSION AUDIT';
+      }
     }
 
-    function renderGapAuditReport(rep) {
-      document.getElementById('gapAuditTimestamp').textContent = `AUDITED ${rep.auditedAt || ''} · ${rep.itemCount || state.items.length} PIECES · SCORE ${rep.coherenceScore || ''}`;
-      const gaps = Array.isArray(rep.topGaps) ? rep.topGaps : [];
-      document.getElementById('radarAiContent').innerHTML = `
-        <div class="verdict-grid" style="margin-top:6px;">
-          <div class="verdict-subbox">
-            <h4>COLLECTION SUMMARY (${esc(rep.coherenceScore || '')})</h4>
-            <p>${esc(rep.diagnosis || '')}</p>
-          </div>
-          <div class="verdict-subbox">
-            <h4>PALETTE &amp; UNDERTONE STUDY</h4>
-            <p>${esc(rep.colorVerdict || '')}</p>
-          </div>
-        </div>
-        ${rep.redundancies ? `<p style="font-size:11px; color:var(--ink-muted); margin-bottom:16px;"><strong style="color:var(--ink); font-size:9px; letter-spacing:0.13em; text-transform:uppercase;">ALREADY COVERED:</strong> ${esc(rep.redundancies)}</p>` : ''}
-        <div class="pack-group-title">FIVE PIECES TO CONSIDER NEXT</div>
-        <div class="gap-list">
-          ${gaps.map((g, idx) => {
-            const mates = (g.pairsWithIds || []).map(id => state.items.find(i => i.id === id)).filter(Boolean);
-            return `
-              <div class="gap-item">
-                <div class="gap-rank">0${g.rank || idx + 1}</div>
-                <div>
-                  <div class="gap-title">${esc(g.item || '')}</div>
-                  <div class="gap-meta">${esc(g.category || '')} · COLOR: ${esc(g.recommendedColor || '')} · SPEC: ${esc(g.recommendedCutFabric || '')}</div>
-                  <p style="font-size:11.5px; color:var(--ink-soft); margin-bottom:10px;">${esc(g.why || '')}</p>
-                  ${mates.length ? `<div class="mini-strip-row" style="padding:8px;"><span style="font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-muted); margin-right:4px;">PAIRS WITH:</span>${mates.map(m => `<img class="mini-strip-img" style="height:52px;" src="${m.image}" title="${esc(m.id + ' · ' + m.name)}" onclick="openItemModal('${esc(m.id)}')" />`).join('')}</div>` : ''}
-                </div>
-              </div>`;
-          }).join('')}
-        </div>`;
+    function renderGapAuditReport() {
+      const container = document.getElementById('radarAiContent');
+      const tsEl = document.getElementById('gapAuditTimestamp');
+      const list = (state.gapReports || []).slice().sort((a, b) => Number(b.createdTs || b.updatedAt || 0) - Number(a.createdTs || a.updatedAt || 0));
+
+      if (!list.length) {
+        if (tsEl) tsEl.textContent = '';
+        container.innerHTML = `
+          <div class="empty-state" style="padding:44px 20px;">
+            <h3>Begin Your Collection Audit</h3>
+            <p>Select <strong>COMMISSION AUDIT</strong>. DOBI first analyzes your complete wardrobe to propose 5 strategic additions, then browses your saved websites for authentic matches. Every audit stays saved here from newest to oldest.</p>
+          </div>`;
+        return;
+      }
+
+      if (tsEl) tsEl.textContent = `${list.length} SAVED AUDIT${list.length === 1 ? '' : 'S'} · NEWEST TO OLDEST`;
+
+      container.innerHTML = `<div class="audit-stream">` + list.map((rep, repIdx) => {
+        const gaps = Array.isArray(rep.topGaps) ? rep.topGaps : [];
+        const auditNum = list.length - repIdx;
+        const isLatest = repIdx === 0;
+        return `
+          <article class="audit-block ${isLatest ? 'is-latest' : ''}">
+            <div class="audit-block-header">
+              <div>
+                ${isLatest ? '<span class="audit-badge-latest">LATEST AUDIT</span>' : ''}
+                <span style="font-size:9.5px; letter-spacing:0.15em; text-transform:uppercase; color:var(--ink);">AUDIT #${auditNum} &nbsp;·&nbsp; ${esc(rep.auditedAt || '')}</span>
+                <span style="font-size:9px; letter-spacing:0.13em; text-transform:uppercase; color:var(--ink-light); margin-left:8px;">${rep.itemCount || state.items.length} PIECES · SCORE ${esc(rep.coherenceScore || '')}</span>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" onclick="deleteGapAudit('${esc(rep.id)}')">REMOVE AUDIT</button>
+            </div>
+
+            <div class="verdict-grid" style="margin-top:0;">
+              <div class="verdict-subbox">
+                <h4>COLLECTION SUMMARY (${esc(rep.coherenceScore || '')})</h4>
+                <p>${esc(rep.diagnosis || '')}</p>
+              </div>
+              <div class="verdict-subbox">
+                <h4>PALETTE &amp; UNDERTONE STUDY</h4>
+                <p>${esc(rep.colorVerdict || '')}</p>
+              </div>
+            </div>
+            ${rep.redundancies ? `<p style="font-size:11px; color:var(--ink-muted); margin-bottom:16px;"><strong style="color:var(--ink); font-size:9px; letter-spacing:0.13em; text-transform:uppercase;">ALREADY COVERED:</strong> ${esc(rep.redundancies)}</p>` : ''}
+            <div class="pack-group-title">FIVE PIECES TO CONSIDER NEXT</div>
+            <div class="gap-list">
+              ${gaps.map((g, idx) => {
+                const mates = (g.pairsWithIds || []).map(id => state.items.find(i => i.id === id)).filter(Boolean);
+                const swatches = getGapColorSwatches(g);
+                const primaryHex = swatches[0]?.hex || '#8B857C';
+                const shopOpts = getGapShopOptions(g);
+                return `
+                  <div class="gap-item">
+                    <div class="gap-rank">0${g.rank || idx + 1}</div>
+                    <div>
+                      <div class="gap-title">${esc(g.item || '')}</div>
+                      <div class="gap-meta">${esc(g.category || '')} · COLOR: ${esc(g.recommendedColor || '')} · SPEC: ${esc(g.recommendedCutFabric || '')}</div>
+                      <p style="font-size:11.5px; color:var(--ink-soft); margin-bottom:10px;">${esc(g.why || '')}</p>
+
+                      <!-- COLOR CIRCLES & DOBI CREDIBLE SHOPPING LINKS -->
+                      <div class="gap-invest-band">
+                        <div class="gap-invest-head">
+                          <div class="gap-color-circles">
+                            <span style="font-size:8px; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-light);">TARGET TONE:</span>
+                            ${swatches.map(sw => `
+                              <span class="gap-color-pill" title="${esc(sw.name + ' · ' + sw.hex)}">
+                                <span class="gap-color-dot" style="background:${esc(sw.hex)};"></span>
+                                <span>${esc(sw.name)}</span>
+                              </span>`).join('')}
+                          </div>
+                          <button type="button" class="btn btn-ghost btn-sm" id="sourceGapBtn_${esc(rep.id)}_${idx}" onclick="sourceLiveProductsForGap('${esc(rep.id)}', ${idx})">${g.liveSourcedAt ? 'REFRESH LIVE LINKS' : 'BROWSE MY WEBSITES'}</button>
+                        </div>
+
+                        <div class="gap-shop-strip">
+                          ${shopOpts.map(opt => `
+                            <a class="gap-shop-card" href="${esc(opt.url)}" target="_blank" rel="noopener noreferrer" onclick="trackShopLinkClick('${esc(opt.store)}', '${esc(opt.title)}')" ${opt.isLiveProduct ? `data-live-url="${esc(opt.url)}"` : ''} data-title="${esc(opt.title)}">
+                              <div class="gap-shop-media">
+                                <span class="gap-shop-badge ${opt.isLiveProduct ? 'live' : ''}">${opt.isLiveProduct ? 'VERIFIED LINK' : 'APPROVED SITE'}</span>
+                                ${opt.imageUrl
+                                  ? `<img src="${esc(opt.imageUrl)}" alt="${esc(opt.title)}" loading="lazy" />`
+                                  : `<div class="gap-shop-fallback">
+                                       <span class="gap-shop-fallback-circle" style="background:${esc(primaryHex)};"></span>
+                                       <span class="gap-shop-fallback-brand">${esc(opt.store)}</span>
+                                     </div>`}
+                              </div>
+                              <div class="gap-shop-body">
+                                <div class="gap-shop-store">
+                                  <span>${esc(opt.store)}</span>
+                                  ${opt.approxPrice ? `<span>${esc(opt.approxPrice)}</span>` : ''}
+                                </div>
+                                <div class="gap-shop-title">${esc(opt.title)}</div>
+                                <div class="gap-shop-cta">
+                                  <span>${opt.isLiveProduct ? 'VIEW PIECE' : 'BROWSE OUTLET'}</span>
+                                  <span>&nearr;</span>
+                                </div>
+                              </div>
+                            </a>`).join('')}
+                        </div>
+                      </div>
+
+                      ${mates.length ? `<div class="mini-strip-row" style="padding:8px;"><span style="font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-muted); margin-right:4px;">PAIRS WITH:</span>${mates.map(m => `<img class="mini-strip-img" style="height:52px;" src="${m.image}" title="${esc(m.id + ' · ' + m.name)}" onclick="openItemModal('${esc(m.id)}')" />`).join('')}</div>` : ''}
+                    </div>
+                  </div>`;
+              }).join('')}
+            </div>
+          </article>`;
+      }).join('') + `</div>`;
+      hydrateGapShopImages(container);
     }
 
     /* ============================================================
@@ -4589,6 +5896,7 @@ Conduct a sharp, non-generic audit. Return ONLY valid JSON:
       document.getElementById('dnaConstitution').value = state.dna.constitution;
       document.getElementById('dnaAvoid').value = state.dna.avoid;
       renderPortraits();
+      renderDobiMemorySection();
     }
 
     function renderPortraits() {
@@ -4750,6 +6058,9 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       document.getElementById('settingGhOwner').value = state.settings.ghOwner || '';
       document.getElementById('settingGhRepo').value = state.settings.ghRepo || 'prive-vault';
       document.getElementById('settingGhToken').value = state.settings.ghToken || '';
+      const remCb = document.getElementById('settingGhRemember');
+      if (remCb) remCb.checked = state.settings.ghRemember !== false;
+      renderCustomStoresTable();
       updateSyncIndicators();
       updateEditorialUIState();
       renderPinterestSection();
@@ -4794,8 +6105,9 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       state.settings.brandName = (document.getElementById('settingBrandName').value.trim() || 'PRIVÉ').toUpperCase();
       state.settings.homeCity = document.getElementById('settingHomeCity').value.trim() || 'Noida';
       state.settings.currency = document.getElementById('settingCurrency').value.trim() || '₹';
+      readCustomStoresFromDom(false);
       saveLocalSettings(); applyBrandIdentity(); renderClosetBanner();
-      showToast('Preferences saved.');
+      showToast('DOBI settings saved.');
     }
 
     async function testApiKey() {
@@ -4804,10 +6116,10 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       btn.disabled = true; btn.textContent = 'VERIFYING...';
       box.className = 'status-box show'; box.textContent = `Connecting to ${getActiveModel()}...`;
       try {
-        const reply = await callGemini({ parts: [{ text: 'Reply with only: PRIVÉ READY' }], expectJson: false });
-        box.className = 'status-box show ok'; box.textContent = `Connected to ${getActiveModel()} — "${reply}"`;
+        const reply = await callGemini({ parts: [{ text: 'Reply with only: DOBI READY' }], expectJson: false });
+        box.className = 'status-box show ok'; box.textContent = `DOBI online (${getActiveModel()}) — "${reply}"`;
       } catch (err) { box.className = 'status-box show err'; box.textContent = err.message; }
-      finally { btn.disabled = false; btn.textContent = 'VERIFY CONNECTION'; }
+      finally { btn.disabled = false; btn.textContent = 'VERIFY DOBI'; }
     }
 
     function toggleStudioBlend(enabled) {
@@ -4830,30 +6142,40 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       state.profile = { ...DEFAULT_PROFILE, portraits: [] };
       state.dna = { constitution: DEFAULT_CONSTITUTION, avoid: DEFAULT_AVOID };
       state.copyOverrides = {};
+      state.gapReports = [];
       state.pinterest = { boardUrl: '', aiDigest: '', lastStudiedAt: '', pins: [] };
-      state.deletedIds = { items: {}, lookbook: {}, trips: {}, pins: {} };
+      state.dobiMemory = { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0 };
+      state.dobiTheme = { bg: '', studio: '', ink: '', customCss: '' };
+      state.customOccasions = [];
+      state.deletedIds = { items: {}, lookbook: {}, trips: {}, pins: {}, gapReports: {} };
       await persistItems(); await persistTrips(); await persistLookbook();
       await persistBuyHistory(); await persistGapReport(); await persistProfile(); await persistDNA();
-      await persistCopyOverrides(); await persistPinterest(); await persistDeletedIds();
-      applyCopyOverrides(); renderPinterestSection(); renderCloset(); showToast('Archive reset.');
+      await persistCopyOverrides(); await persistPinterest(); await persistDobiMemory(); await persistDobiTheme(); await persistCustomOccasions(); await persistDeletedIds();
+      applyDobiTheme(); renderCustomOccasionChips(); applyCopyOverrides(); renderPinterestSection(); renderDobiMemorySection(); renderCloset(); showToast('Archive reset.');
     }
 
     function exportBackup() {
       const payload = {
         exportedAt: new Date().toISOString(),
-        version: 9,
+        version: 11,
         brandName: state.settings.brandName,
         homeCity: state.settings.homeCity,
         currency: state.settings.currency,
+        preferredStores: state.settings.preferredStores,
+        customStores: state.settings.customStores,
         items: state.items,
         lookbook: state.lookbook,
         trips: state.trips,
         profile: state.profile,
         dna: state.dna,
         buyHistory: state.buyHistory,
-        gapReport: state.gapReport,
+        gapReport: state.gapReports[0] || state.gapReport || null,
+        gapReports: state.gapReports,
         copyOverrides: state.copyOverrides,
-        pinterest: state.pinterest
+        pinterest: state.pinterest,
+        dobiMemory: state.dobiMemory,
+        dobiTheme: state.dobiTheme,
+        customOccasions: state.customOccasions
       };
       const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
@@ -4875,7 +6197,31 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         if (data.dna) state.dna = data.dna;
         if (data.profile) state.profile = { ...DEFAULT_PROFILE, ...data.profile };
         if (Array.isArray(data.buyHistory)) state.buyHistory = data.buyHistory;
-        if (data.gapReport) state.gapReport = data.gapReport;
+        if (Array.isArray(data.gapReports)) {
+          state.gapReports = data.gapReports;
+          state.gapReport = state.gapReports[0] || null;
+        } else if (data.gapReport) {
+          const migrated = { id: data.gapReport.id || ('audit_' + Date.now()), createdTs: data.gapReport.createdTs || Date.now(), updatedAt: Date.now(), ...data.gapReport };
+          state.gapReports = [migrated];
+          state.gapReport = migrated;
+        }
+        if (data.dobiMemory && typeof data.dobiMemory === 'object') {
+          state.dobiMemory = { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0, ...data.dobiMemory };
+          await persistDobiMemory();
+        }
+        if (data.dobiTheme && typeof data.dobiTheme === 'object') {
+          state.dobiTheme = { bg: '', studio: '', ink: '', customCss: '', ...data.dobiTheme };
+          await persistDobiTheme();
+          applyDobiTheme();
+        }
+        if (Array.isArray(data.customOccasions)) {
+          state.customOccasions = data.customOccasions;
+          await persistCustomOccasions();
+          renderCustomOccasionChips();
+        }
+        if (Array.isArray(data.customStores)) {
+          state.settings.customStores = normalizeCustomStores(data.customStores);
+        }
         if (data.copyOverrides && typeof data.copyOverrides === 'object') {
           state.copyOverrides = data.copyOverrides;
           await persistCopyOverrides();
@@ -4894,6 +6240,7 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         if (data.brandName) state.settings.brandName = data.brandName;
         if (data.homeCity) state.settings.homeCity = data.homeCity;
         if (data.currency) state.settings.currency = data.currency;
+        if (data.preferredStores) state.settings.preferredStores = data.preferredStores;
         saveLocalSettings(); applyBrandIdentity();
         await persistItems(); await persistTrips(); await persistLookbook();
         await persistProfile(); await persistDNA(); await persistBuyHistory(); await persistGapReport();
@@ -4929,6 +6276,8 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
 
     const PLAINTEXT_CE_VALUE = supportsPlaintextEditable() ? 'plaintext-only' : 'true';
 
+    let activeCopyModalEl = null;
+
     function registerEditableCopyTargets() {
       const skipIds = new Set([
         'brandMasthead', 'gridHeading', 'gridMeta', 'navCount', 'lbNavCount',
@@ -4939,11 +6288,12 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         'uploadQueueTitle', 'uploadQueueMeta', 'uploadQueueLog',
         'syncProgressText', 'syncProgressPct', 'keyStatusBox', 'brandStatusBox',
         'vaultStatusBox', 'dnaStatusBox', 'portraitStatusBox', 'copyEditDefaultHint',
-        'pinterestStatsLabel', 'pinterestStudiedLabel', 'pinterestStatusBox'
+        'pinterestStatsLabel', 'pinterestStudiedLabel', 'pinterestStatusBox',
+        'copyEditContextBadge', 'dobiMemoryStats', 'dobiDrawerSub', 'auditPhaseText',
+        'toggleEditorialSettingsBtn', 'syncRailBtn', 'mobileSyncBtn', 'dobiFab', 'dobiSendBtn', 'dobiUndoBtn'
       ]);
 
       const usedKeys = new Set();
-      // First register any explicit data-copy-key elements
       document.querySelectorAll('[data-copy-key]').forEach(el => {
         const key = el.getAttribute('data-copy-key');
         if (!key) return;
@@ -4953,12 +6303,11 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         }
       });
 
-      // Auto-register static copy across all views and static modals
       const containers = document.querySelectorAll('.view-section, #uploadModal, #saveLookModal');
       const selector = [
         'h1.page-title', 'h2.page-title', '.page-kicker', '.page-subtitle',
         '.dna-card h3', '.settings-card h3', '.settings-full-card h3', '.radar-card h3',
-        '.radar-card .sub', '.dna-card > p', '.settings-desc', '.portrait-card > p',
+        '.radar-card .sub', '.dna-card p', '.settings-desc', '.portrait-card p',
         '.field-label', '.dna-section-label', '.dna-section-hint', '.profile-subgroup-label',
         '.dropzone-title', '.dropzone-sub', '.mode-tab', '.occasion-chip', '.view-label',
         '.btn', '.empty-state h3', '.empty-state p'
@@ -4969,13 +6318,12 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         container.querySelectorAll(selector).forEach(el => {
           if (el.hasAttribute('data-copy-key')) return;
           if (el.id && skipIds.has(el.id)) return;
-          if (el.closest('#editorialBar') || el.closest('#copyEditModal')) return;
-          // Skip elements containing form controls or complex nested markup (other than simple text)
+          if (el.closest('#editorialBar') || el.closest('#copyEditModal') || el.closest('#dobiDrawer') || el.closest('#customStoresContainer')) return;
           if (el.querySelector('input, select, textarea, img, button, span[id]')) return;
           if (el.children.length > 0) return;
 
           const txt = el.textContent.trim();
-          if (!txt || txt.length > 260) return;
+          if (!txt || txt.length > 320) return;
 
           const tag = el.tagName.toLowerCase();
           let baseKey = `${scope}.${tag}.${slugifyCopyText(txt)}`;
@@ -5006,10 +6354,42 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       updateEditorialUIState();
     }
 
-    function isModalCopyTarget(el) {
-      if (!el) return false;
+    function detectCopyElementContext(el) {
+      const sec = el.closest('.view-section, .modal-backdrop');
+      const secId = (sec?.id || 'navigation').replace(/^view-/, '');
+      const pageNames = {
+        closet: 'Wardrobe Gallery',
+        lookbook: 'Lookbook',
+        style: 'The Atelier (Outfit Studio)',
+        pack: 'Travel Consultant',
+        buy: 'Buying Advisor',
+        radar: 'Gap Analyzer',
+        dna: 'Profile & DNA',
+        settings: 'Settings',
+        uploadModal: 'Add Piece Modal',
+        saveLookModal: 'Save Look Modal',
+        navigation: 'Main Navigation'
+      };
+      const pageName = pageNames[secId] || secId;
+      const cls = el.className || '';
       const tag = el.tagName.toLowerCase();
-      return tag === 'button' || tag === 'a' || !!el.closest('button, a, .dropzone');
+      let role = 'Body Copy';
+      if (cls.includes('page-title') || tag === 'h1' || tag === 'h2') role = 'Page Heading';
+      else if (cls.includes('page-kicker') || cls.includes('dna-section-label')) role = 'Section Kicker';
+      else if (cls.includes('page-subtitle') || cls.includes('sub')) role = 'Subheading';
+      else if (tag === 'h3' || tag === 'h4') role = 'Card Heading';
+      else if (cls.includes('field-label') || cls.includes('profile-subgroup-label')) role = 'Field Label';
+      else if (tag === 'button' || el.closest('button')) role = 'Button / Navigation Label';
+      else if (tag === 'p' || cls.includes('settings-desc')) role = 'Body Description';
+
+      const pageSnippets = [];
+      if (sec) {
+        sec.querySelectorAll('h1, h2, h3, .page-kicker, .page-subtitle').forEach(node => {
+          const t = node.textContent.trim();
+          if (t && pageSnippets.length < 10) pageSnippets.push(t);
+        });
+      }
+      return { pageName, role, pageSnippets };
     }
 
     function updateEditorialUIState() {
@@ -5024,26 +6404,14 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       const next = typeof forceVal === 'boolean' ? forceVal : !state.editorialMode;
       state.editorialMode = next;
       document.body.classList.toggle('editorial-mode', next);
-
-      document.querySelectorAll('[data-copy-key]').forEach(el => {
-        if (isModalCopyTarget(el)) {
-          el.removeAttribute('contenteditable');
-          return;
-        }
-        if (next) {
-          el.setAttribute('contenteditable', PLAINTEXT_CE_VALUE);
-          el.setAttribute('spellcheck', 'true');
-        } else {
-          el.removeAttribute('contenteditable');
-        }
-      });
+      if (next) registerEditableCopyTargets();
 
       const activeSec = document.querySelector('.view-section.active');
       const edSel = document.getElementById('editorialPageSelect');
       if (activeSec && edSel) edSel.value = activeSec.id.replace(/^view-/, '');
 
       updateEditorialUIState();
-      showToast(next ? 'Editorial Mode on — click any text or button to rewrite' : 'Editorial Mode closed — edits saved');
+      showToast(next ? 'Editorial Mode on — click any heading, text, or button to edit or use AI' : 'Editorial Mode closed — edits saved');
     }
 
     async function saveCopyKeyValue(key, rawValue) {
@@ -5062,11 +6430,90 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       const key = el.getAttribute('data-copy-key');
       if (!key) return;
       activeCopyModalKey = key;
+      activeCopyModalEl = el;
+      const ctx = detectCopyElementContext(el);
+      const badge = document.getElementById('copyEditContextBadge');
+      if (badge) badge.textContent = `EDITORIAL MODE · ${ctx.pageName.toUpperCase()} · ${ctx.role.toUpperCase()}`;
+
       const inp = document.getElementById('copyEditInput');
-      inp.value = el.textContent.trim();
-      document.getElementById('copyEditDefaultHint').textContent = `Original: "${DEFAULT_COPY_MAP[key] || el.textContent.trim()}"`;
+      const curText = el.textContent.trim();
+      inp.value = curText;
+      inp.style.minHeight = curText.length > 55 ? '92px' : '48px';
+      document.getElementById('copyEditDefaultHint').textContent = `Original: "${DEFAULT_COPY_MAP[key] || curText}"`;
+
+      const wrap = document.getElementById('copyAiIdeasWrap');
+      const list = document.getElementById('copyAiIdeasList');
+      if (wrap) wrap.classList.remove('show');
+      if (list) list.innerHTML = '';
+
       openModal('copyEditModal');
       setTimeout(() => { inp.focus(); inp.select(); }, 40);
+    }
+
+    async function generateCopyIdeasWithAI() {
+      if (!activeCopyModalKey || !activeCopyModalEl) return;
+      const btn = document.getElementById('copyAiIdeasBtn');
+      const wrap = document.getElementById('copyAiIdeasWrap');
+      const list = document.getElementById('copyAiIdeasList');
+      const ctx = detectCopyElementContext(activeCopyModalEl);
+      const currentText = document.getElementById('copyEditInput').value.trim() || activeCopyModalEl.textContent.trim();
+
+      btn.disabled = true; btn.textContent = 'DOBI WRITING...';
+      wrap.classList.add('show');
+      list.innerHTML = `<div style="font-size:10px; letter-spacing:0.13em; text-transform:uppercase; color:var(--ink-muted); padding:10px 0;">DOBI IS CRAFTING 5 LUXURY EDITORIAL IDEAS FOR ${esc(ctx.pageName.toUpperCase())}...</div>`;
+
+      const prompt = `You are DOBI, the editorial copy director for "${state.settings.brandName || 'PRIVÉ'}", an ultra-luxury private menswear wardrobe web app inspired by Parisian Haute Couture and minimalist Zara/Saint Laurent editorial typography.
+
+TARGET ELEMENT TO REWRITE:
+- Page: ${ctx.pageName}
+- Element Role: ${ctx.role}
+- Current Wording: "${currentText}"
+- Surrounding Page Context: ${ctx.pageSnippets.join(' | ') || ctx.pageName}
+
+Write 5 distinct, elevated alternatives specifically suited for this exact ${ctx.role} on the ${ctx.pageName} page.
+Rules:
+- Language must be simple, effortless to understand, and quietly luxurious—never cheesy, never generic SaaS/tech jargon.
+- Match the approximate length and punchiness appropriate for a ${ctx.role} (short & crisp for headings/buttons; clear 1–2 sentences for body copy).
+- Make all 5 meaningfully different in angle (e.g., Minimalist, Haute Couture, Editorial, Direct, Poetic).
+
+Return ONLY valid JSON:
+{
+  "ideas": [
+    { "style": "Minimalist", "text": "Proposed copy here" },
+    { "style": "Haute Couture", "text": "Proposed copy here" },
+    { "style": "Editorial", "text": "Proposed copy here" },
+    { "style": "Direct", "text": "Proposed copy here" },
+    { "style": "Poetic", "text": "Proposed copy here" }
+  ]
+}`;
+
+      try {
+        const res = await callGemini({ parts: [{ text: prompt }], expectJson: true });
+        const ideas = Array.isArray(res?.ideas) ? res.ideas.slice(0, 5) : [];
+        if (!ideas.length) throw new Error('No ideas returned.');
+        list.innerHTML = ideas.map((idea, i) => `
+          <button type="button" class="ai-idea-card" onclick="pickCopyAiIdea(${i})" data-idea-text="${esc(idea.text || '')}">
+            <span class="ai-idea-meta">
+              <span>0${i + 1} · ${esc(idea.style || 'OPTION')}</span>
+              <span>USE THIS &rsaquo;</span>
+            </span>
+            <span class="ai-idea-text">${esc(idea.text || '')}</span>
+          </button>`).join('');
+      } catch (err) {
+        list.innerHTML = `<div style="font-size:10.5px; color:var(--danger); padding:8px 0;">${esc(err.message)}</div>`;
+      } finally {
+        btn.disabled = false; btn.textContent = '✦ EDIT WITH A.I. (5 IDEAS)';
+      }
+    }
+
+    function pickCopyAiIdea(idx) {
+      const cards = document.querySelectorAll('#copyAiIdeasList .ai-idea-card');
+      const card = cards[idx];
+      if (!card) return;
+      const chosen = card.getAttribute('data-idea-text') || '';
+      const inp = document.getElementById('copyEditInput');
+      if (inp) { inp.value = chosen; inp.focus(); }
+      showToast('Idea loaded — tap APPLY to save or tweak freely.');
     }
 
     async function confirmCopyModalEdit() {
@@ -5074,7 +6521,7 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       const val = document.getElementById('copyEditInput').value;
       await saveCopyKeyValue(activeCopyModalKey, val);
       closeModal('copyEditModal');
-      showToast('Label updated.');
+      showToast('Copy updated.');
     }
 
     async function restoreCopyModalDefault() {
@@ -5109,67 +6556,31 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
     }
 
     function wireEditorialListeners() {
-      // Intercept clicks on interactive elements while Editorial Mode is ON
       document.addEventListener('click', (e) => {
         if (!state.editorialMode) return;
-        if (e.target.closest('#editorialBar') || e.target.closest('#copyEditModal') || e.target.closest('#toggleEditorialSettingsBtn')) return;
+        if (
+          e.target.closest('#editorialBar') ||
+          e.target.closest('#copyEditModal') ||
+          e.target.closest('#dobiDrawer') ||
+          e.target.closest('#dobiFab') ||
+          e.target.closest('#toggleEditorialSettingsBtn')
+        ) return;
 
         const copyEl = e.target.closest('[data-copy-key]');
-        if (copyEl && isModalCopyTarget(copyEl)) {
+        if (copyEl) {
           e.preventDefault();
           e.stopPropagation();
           openCopyEditModal(copyEl);
           return;
         }
-        // Also intercept clicks on buttons containing a data-copy-key span (e.g. WARDROBE [22])
         const btn = e.target.closest('button, a');
-        if (btn && !btn.closest('#editorialBar') && !btn.closest('#copyEditModal')) {
+        if (btn) {
           const innerKey = btn.querySelector('[data-copy-key]');
           if (innerKey) {
             e.preventDefault();
             e.stopPropagation();
             openCopyEditModal(innerKey);
           }
-        }
-      }, true);
-
-      // Save inline contenteditable text on blur
-      document.addEventListener('blur', (e) => {
-        if (!state.editorialMode) return;
-        const el = e.target;
-        if (!el || !el.hasAttribute || !el.hasAttribute('data-copy-key') || isModalCopyTarget(el)) return;
-        const key = el.getAttribute('data-copy-key');
-        const nextVal = el.textContent.trim();
-        const prevVal = state.copyOverrides[key] ?? DEFAULT_COPY_MAP[key] ?? '';
-        if (nextVal !== prevVal) {
-          saveCopyKeyValue(key, nextVal).then(() => showToast('Copy saved.'));
-        }
-      }, true);
-
-      // Commit on Enter, cancel on Escape for inline editing
-      document.addEventListener('keydown', (e) => {
-        if (!state.editorialMode) return;
-        const el = e.target;
-        if (!el || !el.hasAttribute || !el.hasAttribute('data-copy-key') || isModalCopyTarget(el)) return;
-        if (e.key === 'Enter') {
-          e.preventDefault();
-          el.blur();
-        } else if (e.key === 'Escape') {
-          const key = el.getAttribute('data-copy-key');
-          el.textContent = state.copyOverrides[key] ?? DEFAULT_COPY_MAP[key] ?? '';
-          el.blur();
-        }
-      }, true);
-
-      // Strip rich formatting on paste in browsers without plaintext-only
-      document.addEventListener('paste', (e) => {
-        if (!state.editorialMode) return;
-        const el = e.target;
-        if (!el || !el.hasAttribute || !el.hasAttribute('data-copy-key') || isModalCopyTarget(el)) return;
-        if (PLAINTEXT_CE_VALUE !== 'plaintext-only') {
-          e.preventDefault();
-          const plain = (e.clipboardData || window.clipboardData).getData('text/plain');
-          document.execCommand('insertText', false, plain);
         }
       }, true);
     }
@@ -5302,19 +6713,49 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       return data;
     }
 
-    function saveVaultCredentialsFromInputs() {
+    function saveVaultCredentialsFromInputs(forceFromDom = false) {
+      const inSettings = document.getElementById('view-settings')?.classList.contains('active');
+      if (!forceFromDom && !inSettings) {
+        // Never overwrite saved credentials with unloaded DOM inputs when clicking SYNC from another page!
+        updateSyncIndicators();
+        return;
+      }
       const o = document.getElementById('settingGhOwner');
       const r = document.getElementById('settingGhRepo');
       const t = document.getElementById('settingGhToken');
-      if (o) state.settings.ghOwner = o.value.trim();
-      if (r) state.settings.ghRepo = r.value.trim() || 'prive-vault';
-      if (t) state.settings.ghToken = t.value.trim();
+      const rem = document.getElementById('settingGhRemember');
+      const oVal = o ? o.value.trim() : '';
+      const rVal = r ? r.value.trim() : '';
+      const tVal = t ? t.value.trim() : '';
+      if (forceFromDom || oVal) state.settings.ghOwner = oVal;
+      if (forceFromDom || rVal) state.settings.ghRepo = rVal || 'prive-vault';
+      if (forceFromDom || tVal) state.settings.ghToken = tVal;
+      if (rem) state.settings.ghRemember = !!rem.checked;
       saveLocalSettings();
       updateSyncIndicators();
     }
 
+    function onToggleGhRemember(checked) {
+      state.settings.ghRemember = !!checked;
+      saveVaultCredentialsFromInputs(true);
+      showToast(checked ? 'GitHub credentials will stay remembered on this device.' : 'Credentials will stay for this session only.');
+    }
+
+    function forgetSavedVaultCredentials() {
+      if (!confirm('Forget saved GitHub username and token on this device? (Your wardrobe stays safe.)')) return;
+      state.settings.ghOwner = '';
+      state.settings.ghToken = '';
+      const o = document.getElementById('settingGhOwner');
+      const t = document.getElementById('settingGhToken');
+      if (o) o.value = '';
+      if (t) t.value = '';
+      saveLocalSettings();
+      updateSyncIndicators();
+      showToast('Saved GitHub credentials cleared from this device.');
+    }
+
     async function saveAndVerifyVault() {
-      saveVaultCredentialsFromInputs();
+      saveVaultCredentialsFromInputs(true);
       const box = document.getElementById('vaultStatusBox');
       const btn = document.getElementById('verifyVaultBtn');
 
@@ -5420,11 +6861,11 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
 
     async function syncWithCloud(mode = 'merge') {
       if (state.isSyncing) return;
-      saveVaultCredentialsFromInputs();
+      saveVaultCredentialsFromInputs(false);
 
       if (!isVaultConfigured()) {
         switchView('settings');
-        showToast('Connect your GitHub Cloud Vault in Preferences first.');
+        showToast('Connect your GitHub Cloud Vault in Settings first.');
         return;
       }
 
@@ -5472,13 +6913,24 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
           lastStudiedAt: state.pinterest?.lastStudiedAt || '',
           pins: (state.pinterest?.pins || []).slice()
         };
-        let mergedGap = state.gapReport;
+        let mergedGapReports = (state.gapReports || []).slice();
+        let mergedDobiMemory = {
+          events: (state.dobiMemory?.events || []).slice(),
+          likes: (state.dobiMemory?.likes || []).slice(),
+          dislikes: (state.dobiMemory?.dislikes || []).slice(),
+          tasteSummary: state.dobiMemory?.tasteSummary || '',
+          lastSynthesizedAt: state.dobiMemory?.lastSynthesizedAt || '',
+          lastEventCountAtSynth: state.dobiMemory?.lastEventCountAtSynth || 0
+        };
+        let mergedDobiTheme = { ...(state.dobiTheme || { bg: '', studio: '', ink: '', customCss: '' }) };
+        let mergedOccasions = (state.customOccasions || []).slice();
         let mergedMeta = { ...state.metaUpdatedAt };
         let mergedDeleted = {
           items: { ...(state.deletedIds?.items || {}) },
           lookbook: { ...(state.deletedIds?.lookbook || {}) },
           trips: { ...(state.deletedIds?.trips || {}) },
-          pins: { ...(state.deletedIds?.pins || {}) }
+          pins: { ...(state.deletedIds?.pins || {}) },
+          gapReports: { ...(state.deletedIds?.gapReports || {}) }
         };
 
         if (remoteState && mode === 'pull') {
@@ -5507,19 +6959,27 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
               }))
             };
           }
-          mergedGap = remoteState.gapReport || null;
+          if (Array.isArray(remoteState.gapReports)) mergedGapReports = remoteState.gapReports;
+          else if (remoteState.gapReport) mergedGapReports = [{ id: remoteState.gapReport.id || ('audit_' + Date.now()), createdTs: remoteState.gapReport.createdTs || Date.now(), updatedAt: Date.now(), ...remoteState.gapReport }];
+          else mergedGapReports = [];
+          if (remoteState.dobiMemory) mergedDobiMemory = { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0, ...remoteState.dobiMemory };
+          if (remoteState.dobiTheme) mergedDobiTheme = { bg: '', studio: '', ink: '', customCss: '', ...remoteState.dobiTheme };
+          if (Array.isArray(remoteState.customOccasions)) mergedOccasions = remoteState.customOccasions;
           mergedMeta = remoteState.metaUpdatedAt || mergedMeta;
-          mergedDeleted = remoteState.deletedIds || mergedDeleted;
+          mergedDeleted = { items: {}, lookbook: {}, trips: {}, pins: {}, gapReports: {}, ...(remoteState.deletedIds || {}) };
           if (remoteState.brand?.brandName) state.settings.brandName = remoteState.brand.brandName;
           if (remoteState.brand?.homeCity) state.settings.homeCity = remoteState.brand.homeCity;
           if (remoteState.brand?.currency) state.settings.currency = remoteState.brand.currency;
+          if (remoteState.brand?.preferredStores) state.settings.preferredStores = remoteState.brand.preferredStores;
+          if (Array.isArray(remoteState.brand?.customStores)) state.settings.customStores = normalizeCustomStores(remoteState.brand.customStores);
         } else if (remoteState && mode === 'merge') {
           const rDel = remoteState.deletedIds || {};
           mergedDeleted = {
             items: mergeTombstones(mergedDeleted.items, rDel.items),
             lookbook: mergeTombstones(mergedDeleted.lookbook, rDel.lookbook),
             trips: mergeTombstones(mergedDeleted.trips, rDel.trips),
-            pins: mergeTombstones(mergedDeleted.pins, rDel.pins)
+            pins: mergeTombstones(mergedDeleted.pins, rDel.pins),
+            gapReports: mergeTombstones(mergedDeleted.gapReports, rDel.gapReports)
           };
 
           // Skip demo-only placeholder items if the other side already has real items
@@ -5590,14 +7050,44 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
             };
             if (remPinNewer) mergedMeta.pinterest = rMeta.pinterest;
           }
-          if (Number(rMeta.gapReport || 0) > Number(mergedMeta.gapReport || 0) && remoteState.gapReport) {
-            mergedGap = remoteState.gapReport;
-            mergedMeta.gapReport = rMeta.gapReport;
+          const remoteGapsArr = Array.isArray(remoteState.gapReports)
+            ? remoteState.gapReports
+            : (remoteState.gapReport ? [{ id: remoteState.gapReport.id || 'audit_legacy_1', createdTs: remoteState.gapReport.createdTs || 1, updatedAt: rMeta.gapReport || 1, ...remoteState.gapReport }] : []);
+          mergedGapReports = mergeCollectionById(mergedGapReports, remoteGapsArr, mergedDeleted.gapReports, (loc, rem) => {
+            return Number(rem.updatedAt || 0) > Number(loc.updatedAt || 0) ? rem : loc;
+          }).sort((a, b) => Number(b.createdTs || b.updatedAt || 0) - Number(a.createdTs || a.updatedAt || 0));
+
+          if (remoteState.dobiMemory) {
+            const rm = remoteState.dobiMemory;
+            const evMap = new Map();
+            [...(mergedDobiMemory.events || []), ...(rm.events || [])].forEach(e => { if (e && e.id) evMap.set(e.id, e); });
+            const mergedEvents = Array.from(evMap.values()).sort((a, b) => Number(b.ts || 0) - Number(a.ts || 0)).slice(0, 120);
+            const mergeStrList = (a = [], b = []) => Array.from(new Set([...a, ...b].map(x => String(x || '').trim()).filter(Boolean))).slice(0, 30);
+            const remMemNewer = Number(rMeta.dobiMemory || 0) > Number(mergedMeta.dobiMemory || 0);
+            mergedDobiMemory = {
+              events: mergedEvents,
+              likes: mergeStrList(mergedDobiMemory.likes, rm.likes),
+              dislikes: mergeStrList(mergedDobiMemory.dislikes, rm.dislikes),
+              tasteSummary: remMemNewer ? (rm.tasteSummary || mergedDobiMemory.tasteSummary) : (mergedDobiMemory.tasteSummary || rm.tasteSummary || ''),
+              lastSynthesizedAt: remMemNewer ? (rm.lastSynthesizedAt || mergedDobiMemory.lastSynthesizedAt) : (mergedDobiMemory.lastSynthesizedAt || rm.lastSynthesizedAt || ''),
+              lastEventCountAtSynth: Math.max(Number(mergedDobiMemory.lastEventCountAtSynth || 0), Number(rm.lastEventCountAtSynth || 0))
+            };
+            if (remMemNewer) mergedMeta.dobiMemory = rMeta.dobiMemory;
+          }
+          if (Number(rMeta.dobiTheme || 0) > Number(mergedMeta.dobiTheme || 0) && remoteState.dobiTheme) {
+            mergedDobiTheme = { bg: '', studio: '', ink: '', customCss: '', ...remoteState.dobiTheme };
+            mergedMeta.dobiTheme = rMeta.dobiTheme;
+          }
+          if (Number(rMeta.customOccasions || 0) > Number(mergedMeta.customOccasions || 0) && Array.isArray(remoteState.customOccasions)) {
+            mergedOccasions = remoteState.customOccasions;
+            mergedMeta.customOccasions = rMeta.customOccasions;
           }
           if (Number(rMeta.brand || 0) > Number(mergedMeta.brand || 0) && remoteState.brand) {
             if (remoteState.brand.brandName) state.settings.brandName = remoteState.brand.brandName;
             if (remoteState.brand.homeCity) state.settings.homeCity = remoteState.brand.homeCity;
             if (remoteState.brand.currency) state.settings.currency = remoteState.brand.currency;
+            if (remoteState.brand.preferredStores) state.settings.preferredStores = remoteState.brand.preferredStores;
+            if (Array.isArray(remoteState.brand.customStores)) state.settings.customStores = normalizeCustomStores(remoteState.brand.customStores);
             mergedMeta.brand = rMeta.brand;
           }
         }
@@ -5721,12 +7211,14 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
           // 5. Commit merged vault/state.json
           setSyncProgress(true, 'SAVING VAULT MANIFEST...', 92);
           const manifestPayload = {
-            version: 9,
+            version: 11,
             syncedAt: new Date().toISOString(),
             brand: {
               brandName: state.settings.brandName,
               homeCity: state.settings.homeCity,
-              currency: state.settings.currency
+              currency: state.settings.currency,
+              preferredStores: state.settings.preferredStores,
+              customStores: state.settings.customStores
             },
             metaUpdatedAt: mergedMeta,
             deletedIds: mergedDeleted,
@@ -5737,8 +7229,12 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
             dna: mergedDNA,
             copyOverrides: mergedCopy,
             pinterest: serializedPinterest,
+            dobiMemory: mergedDobiMemory,
+            dobiTheme: mergedDobiTheme,
+            customOccasions: mergedOccasions,
             buyHistory: serializedBuy,
-            gapReport: mergedGap
+            gapReport: mergedGapReports[0] || null,
+            gapReports: mergedGapReports
           };
 
           const jsonB64 = utf8ToBase64(JSON.stringify(manifestPayload));
@@ -5754,7 +7250,11 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         state.dna = mergedDNA;
         state.copyOverrides = mergedCopy;
         state.pinterest = mergedPinterest;
-        state.gapReport = mergedGap;
+        state.gapReports = mergedGapReports;
+        state.gapReport = mergedGapReports[0] || null;
+        state.dobiMemory = mergedDobiMemory;
+        state.dobiTheme = mergedDobiTheme;
+        state.customOccasions = mergedOccasions;
         state.metaUpdatedAt = mergedMeta;
         state.deletedIds = mergedDeleted;
         state.settings.lastSyncAt = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' · ' + new Date().toLocaleDateString();
@@ -5769,7 +7269,11 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
           dbSet('dna', state.dna),
           dbSet('copyOverrides', state.copyOverrides),
           dbSet('pinterest', state.pinterest),
+          dbSet('gapReports', state.gapReports),
           dbSet('gapReport', state.gapReport),
+          dbSet('dobiMemory', state.dobiMemory),
+          dbSet('dobiTheme', state.dobiTheme),
+          dbSet('customOccasions', state.customOccasions),
           dbSet('metaUpdatedAt', state.metaUpdatedAt),
           dbSet('deletedIds', state.deletedIds)
         ]);
@@ -5782,6 +7286,10 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
         renderOutfitSlots();
         renderLookbook();
         renderTripsView();
+        applyDobiTheme();
+        renderCustomOccasionChips();
+        renderCustomStoresTable();
+        renderDobiMemorySection();
         renderRadarView();
         renderPinterestSection();
         updateNavBadges();
@@ -6327,7 +7835,7 @@ Carefully account for indoor lighting cast if present. Return ONLY valid JSON:
       if (!batch.length) { showToast('No pin images ready to study.'); return; }
 
       const btn = document.getElementById('studyPinterestBtn');
-      btn.disabled = true; btn.textContent = 'STUDYING PINS...';
+      btn.disabled = true; btn.textContent = 'SYNCING TO DOBI...';
       setPinterestStatus(`Studying ${batch.length} Pinterest look${batch.length > 1 ? 's' : ''} and updating your AI styling brain...`);
 
       const existingDigest = (state.pinterest.aiDigest || '').trim();
@@ -6367,7 +7875,7 @@ Return ONLY valid JSON:
         setPinterestStatus(err.message, 'err');
         showToast(err.message);
       } finally {
-        btn.disabled = false; btn.textContent = 'SYNC PINS TO AI BRAIN';
+        btn.disabled = false; btn.textContent = 'SYNC PINS TO DOBI';
       }
     }
 
@@ -6399,7 +7907,7 @@ Return ONLY valid JSON:
       const dockBtn = document.getElementById('dockPrimaryBtn');
       btn.disabled = true; btn.textContent = 'REBUILDING...';
       if (dockBtn) { dockBtn.disabled = true; dockBtn.textContent = 'REBUILDING...'; }
-      status.textContent = 'STUDYING PINTEREST LOOK & REBUILDING FROM YOUR WARDROBE...';
+      status.textContent = 'DOBI IS STUDYING YOUR PINTEREST PIN & REBUILDING...';
 
       const skipLaundry = document.getElementById('optSkipLaundry')?.checked;
       const systemText = `You are an elite minimalist haute-couture menswear stylist recreating an attached Pinterest inspiration photo using ONLY the client's actual owned wardrobe.
@@ -6507,6 +8015,443 @@ Return ONLY valid JSON:
       });
     }
 
+
+    /* ============================================================
+       15. V11 DOBI CONTINUOUS LEARNING MEMORY ENGINE
+    ============================================================ */
+    async function recordDobiSignal(type, summary, weight = 1, meta = {}) {
+      if (!state.dobiMemory) {
+        state.dobiMemory = { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0 };
+      }
+      const ev = {
+        id: 'ev_' + Date.now() + '_' + Math.random().toString(16).slice(2, 6),
+        type,
+        summary: String(summary || '').trim(),
+        weight: Number(weight || 0),
+        meta,
+        ts: Date.now()
+      };
+      if (!ev.summary) return;
+      state.dobiMemory.events.unshift(ev);
+      if (state.dobiMemory.events.length > 120) state.dobiMemory.events = state.dobiMemory.events.slice(0, 120);
+
+      if (meta.explicitLike && !state.dobiMemory.likes.includes(meta.explicitLike)) {
+        state.dobiMemory.likes.unshift(meta.explicitLike);
+        state.dobiMemory.likes = state.dobiMemory.likes.slice(0, 25);
+      }
+      if (meta.explicitDislike && !state.dobiMemory.dislikes.includes(meta.explicitDislike)) {
+        state.dobiMemory.dislikes.unshift(meta.explicitDislike);
+        state.dobiMemory.dislikes = state.dobiMemory.dislikes.slice(0, 25);
+      }
+
+      await persistDobiMemory().catch(() => {});
+      renderDobiMemorySection();
+
+      const sinceLast = state.dobiMemory.events.length - Number(state.dobiMemory.lastEventCountAtSynth || 0);
+      if (sinceLast >= 10 && (state.settings.apiKey || '').trim()) {
+        synthesizeDobiMemory(true).catch(() => {});
+      }
+    }
+
+    function buildDobiMemoryContext() {
+      const m = state.dobiMemory || {};
+      const parts = [];
+      if ((m.tasteSummary || '').trim()) parts.push(`SYNTHESIZED BEHAVIORAL PROFILE:\n${m.tasteSummary.trim()}`);
+      if (Array.isArray(m.likes) && m.likes.length) parts.push(`LEARNED LIKES:\n${m.likes.slice(0, 12).map(x => `- ${x}`).join('\n')}`);
+      if (Array.isArray(m.dislikes) && m.dislikes.length) parts.push(`LEARNED DISLIKES (AVOID):\n${m.dislikes.slice(0, 12).map(x => `- ${x}`).join('\n')}`);
+      const recent = (m.events || []).slice(0, 12).map(e => `${e.weight >= 0 ? '[+]' : '[-]'} ${e.summary}`).join('\n');
+      if (recent) parts.push(`RECENT IN-APP INTERACTIONS:\n${recent}`);
+      if (!parts.length) return '';
+      return `DOBI CONTINUOUS LEARNING MEMORY (GROW WITH THE CLIENT'S REAL BEHAVIOR):\n${parts.join('\n')}`;
+    }
+
+    async function synthesizeDobiMemory(silent = false) {
+      const m = state.dobiMemory || {};
+      if (!(m.events?.length || m.likes?.length || m.dislikes?.length)) {
+        if (!silent) showToast('Interact with PRIVÉ first (save looks, wear pieces, decline/swap) so DOBI has signals to study.');
+        return;
+      }
+      if (!(state.settings.apiKey || '').trim()) {
+        if (!silent) showToast('Save your Gemini access key in Settings first.');
+        return;
+      }
+      const btn = document.getElementById('synthesizeMemoryBtn');
+      if (btn && !silent) { btn.disabled = true; btn.textContent = 'SYNTHESIZING...'; }
+
+      const prompt = `You are DOBI analyzing a client's real-world behavioral log inside his wardrobe app PRIVÉ (saves, wears, swaps, declines, acquisitions, outlet clicks, and explicit notes).
+CURRENT SUMMARY: ${m.tasteSummary || 'None yet'}
+CURRENT LIKES: ${JSON.stringify(m.likes || [])}
+CURRENT DISLIKES: ${JSON.stringify(m.dislikes || [])}
+RECENT INTERACTION LOG (newest first):
+${(m.events || []).slice(0, 45).map(e => `${e.weight >= 0 ? 'LIKE (+)' : 'DISLIKE (-)'} [${e.type}]: ${e.summary}`).join('\n')}
+
+Distill genuine behavioral patterns so you style him more accurately every week. Return ONLY valid JSON:
+{
+  "tasteSummary": "3–4 sharp sentences summarizing his real behavioral taste (colors he actually wears, silhouettes he reaches for, layering habits, and friction points).",
+  "likes": ["Up to 8 concise learned affinities"],
+  "dislikes": ["Up to 8 concise learned dislikes / things he avoids"]
+}`;
+
+      try {
+        const res = await callGemini({ parts: [{ text: prompt }], expectJson: true });
+        if (res.tasteSummary) state.dobiMemory.tasteSummary = String(res.tasteSummary).trim();
+        if (Array.isArray(res.likes)) state.dobiMemory.likes = res.likes.map(x => String(x || '').trim()).filter(Boolean).slice(0, 20);
+        if (Array.isArray(res.dislikes)) state.dobiMemory.dislikes = res.dislikes.map(x => String(x || '').trim()).filter(Boolean).slice(0, 20);
+        state.dobiMemory.lastSynthesizedAt = new Date().toLocaleDateString();
+        state.dobiMemory.lastEventCountAtSynth = (state.dobiMemory.events || []).length;
+        await persistDobiMemory();
+        renderDobiMemorySection();
+        if (!silent) showToast('DOBI taste memory updated.');
+      } catch (err) {
+        if (!silent) showToast(err.message);
+      } finally {
+        if (btn && !silent) { btn.disabled = false; btn.textContent = 'SYNTHESIZE WITH DOBI'; }
+      }
+    }
+
+    async function saveDobiTasteSummaryManual() {
+      const el = document.getElementById('dobiTasteSummaryInput');
+      if (!el) return;
+      state.dobiMemory.tasteSummary = el.value.trim();
+      await persistDobiMemory();
+      showToast('DOBI taste summary saved.');
+    }
+
+    async function removeDobiMemoryItem(kind, idx) {
+      if (kind === 'like') state.dobiMemory.likes.splice(idx, 1);
+      else state.dobiMemory.dislikes.splice(idx, 1);
+      await persistDobiMemory();
+      renderDobiMemorySection();
+    }
+
+    async function clearDobiMemory() {
+      if (!confirm('Reset DOBI\'s learned interaction memory? (Your clothes, Lookbook, and Style Constitution remain untouched.)')) return;
+      state.dobiMemory = { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0 };
+      await persistDobiMemory();
+      renderDobiMemorySection();
+      showToast('DOBI learned memory reset.');
+    }
+
+    function renderDobiMemorySection() {
+      const m = state.dobiMemory || { events: [], likes: [], dislikes: [], tasteSummary: '' };
+      const count = (m.events || []).length;
+      const statsEl = document.getElementById('dobiMemoryStats');
+      if (statsEl) statsEl.textContent = `${count} SIGNAL${count === 1 ? '' : 'S'} LEARNED${m.lastSynthesizedAt ? ' · UPDATED ' + m.lastSynthesizedAt : ''}`;
+      const subEl = document.getElementById('dobiDrawerSub');
+      if (subEl) subEl.textContent = `PRIVATE WARDROBE INTELLIGENCE · ${count} SIGNALS`;
+
+      const sumEl = document.getElementById('dobiTasteSummaryInput');
+      if (sumEl && document.activeElement !== sumEl) sumEl.value = m.tasteSummary || '';
+
+      const likesEl = document.getElementById('dobiLikesList');
+      if (likesEl) {
+        const likes = m.likes || [];
+        likesEl.innerHTML = likes.length
+          ? likes.map((t, i) => `<div class="memory-item-row"><span>${esc(t)}</span><button type="button" onclick="removeDobiMemoryItem('like', ${i})" title="Remove">&times;</button></div>`).join('')
+          : `<div class="memory-item-row" style="color:var(--ink-light);">Save looks, log wears, or tell DOBI what you love to build affinities.</div>`;
+      }
+      const disEl = document.getElementById('dobiDislikesList');
+      if (disEl) {
+        const dislikes = m.dislikes || [];
+        disEl.innerHTML = dislikes.length
+          ? dislikes.map((t, i) => `<div class="memory-item-row"><span>${esc(t)}</span><button type="button" onclick="removeDobiMemoryItem('dislike', ${i})" title="Remove">&times;</button></div>`).join('')
+          : `<div class="memory-item-row" style="color:var(--ink-light);">Decline looks, swap suggestions, or tell DOBI what to avoid.</div>`;
+      }
+    }
+
+    /* ============================================================
+       16. V11 LIVE THEME OVERRIDES & CUSTOM OCCASION CHIPS
+    ============================================================ */
+    function applyDobiTheme() {
+      const t = state.dobiTheme || {};
+      const cssParts = [];
+      const vars = [];
+      if (t.bg) vars.push(`--bg: ${t.bg};`);
+      if (t.studio) vars.push(`--studio: ${t.studio};`);
+      if (t.ink) vars.push(`--ink: ${t.ink};`);
+      if (vars.length) cssParts.push(`:root { ${vars.join(' ')} }`);
+      if (t.customCss) cssParts.push(t.customCss);
+      const tag = document.getElementById('dobiLiveTheme');
+      if (tag) tag.textContent = cssParts.join('\n');
+    }
+
+    function renderCustomOccasionChips() {
+      const bar = document.querySelector('.occasion-chips');
+      if (!bar) return;
+      bar.querySelectorAll('.occasion-chip[data-custom-occ="1"]').forEach(el => el.remove());
+      (state.customOccasions || []).forEach(occ => {
+        if (!occ || !occ.label) return;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'occasion-chip';
+        btn.setAttribute('data-custom-occ', '1');
+        btn.textContent = occ.label;
+        btn.onclick = () => applyQuickOccasion(occ.prompt || occ.label);
+        bar.appendChild(btn);
+      });
+    }
+
+    /* ============================================================
+       17. V11 FLOATING DOBI CHATBOT (CONCIERGE + LIVE IN-APP EDITOR)
+    ============================================================ */
+    function toggleDobiChat(forceOpen) {
+      const drawer = document.getElementById('dobiDrawer');
+      if (!drawer) return;
+      const open = typeof forceOpen === 'boolean' ? forceOpen : !drawer.classList.contains('open');
+      drawer.classList.toggle('open', open);
+      document.body.classList.toggle('dobi-open', open);
+      if (open) {
+        renderDobiChatMessages();
+        setTimeout(() => document.getElementById('dobiChatInput')?.focus(), 60);
+      }
+    }
+
+    function renderDobiChatMessages() {
+      const wrap = document.getElementById('dobiMessages');
+      if (!wrap) return;
+      if (!state.dobiChat.length) {
+        wrap.innerHTML = `
+          <div class="dobi-msg assistant">Welcome back. I'm DOBI—your private wardrobe intelligence. Ask me to style an outfit, remember a preference, rewrite any heading on this page, add a shopping website, update a garment's tags, or tweak the app's look right here.</div>`;
+        return;
+      }
+      wrap.innerHTML = state.dobiChat.map(msg => `
+        <div class="dobi-msg ${msg.role === 'user' ? 'user' : 'assistant'}">
+          <div>${esc(msg.text || '')}</div>
+          ${Array.isArray(msg.actionsDone) && msg.actionsDone.length
+            ? `<div class="dobi-action-pills">${msg.actionsDone.map(a => `<span class="dobi-action-pill">&#10003; ${esc(a)}</span>`).join('')}</div>`
+            : ''}
+        </div>`).join('');
+      wrap.scrollTop = wrap.scrollHeight;
+      const undoBtn = document.getElementById('dobiUndoBtn');
+      if (undoBtn) undoBtn.style.display = state.dobiLastUndo ? 'inline-block' : 'none';
+    }
+
+    async function clearDobiChat() {
+      state.dobiChat = [];
+      await persistDobiChat();
+      renderDobiChatMessages();
+    }
+
+    function sendDobiQuick(text) {
+      const inp = document.getElementById('dobiChatInput');
+      if (!inp) return;
+      inp.value = text;
+      sendDobiMessage();
+    }
+
+    async function undoLastDobiLiveChange() {
+      const snap = state.dobiLastUndo;
+      if (!snap) return;
+      if (snap.copyOverrides) { state.copyOverrides = snap.copyOverrides; await persistCopyOverrides(); applyCopyOverrides(); }
+      if (snap.dobiTheme) { state.dobiTheme = snap.dobiTheme; await persistDobiTheme(); applyDobiTheme(); }
+      if (snap.customStores) { state.settings.customStores = snap.customStores; saveLocalSettings(); renderCustomStoresTable(); }
+      state.dobiLastUndo = null;
+      renderDobiChatMessages();
+      showToast('Reverted DOBI\'s last live change.');
+    }
+
+    async function executeDobiActions(actions) {
+      if (!Array.isArray(actions) || !actions.length) return [];
+      const done = [];
+      const undoSnap = {};
+
+      for (const act of actions) {
+        if (!act || !act.type) continue;
+        try {
+          if (act.type === 'update_copy' && act.key && typeof act.value === 'string') {
+            if (!undoSnap.copyOverrides) undoSnap.copyOverrides = { ...state.copyOverrides };
+            await saveCopyKeyValue(act.key, act.value);
+            done.push(`Copy updated (${act.key})`);
+          } else if (act.type === 'update_theme') {
+            if (!undoSnap.dobiTheme) undoSnap.dobiTheme = { ...state.dobiTheme };
+            if (act.reset) {
+              state.dobiTheme = { bg: '', studio: '', ink: '', customCss: '' };
+              done.push('Theme reset to default');
+            } else {
+              if (typeof act.bg === 'string') state.dobiTheme.bg = act.bg;
+              if (typeof act.studio === 'string') state.dobiTheme.studio = act.studio;
+              if (typeof act.ink === 'string') state.dobiTheme.ink = act.ink;
+              if (typeof act.customCss === 'string') state.dobiTheme.customCss = act.customCss;
+              done.push('Live theme updated');
+            }
+            await persistDobiTheme();
+            applyDobiTheme();
+          } else if (act.type === 'update_brand') {
+            if (act.brandName) state.settings.brandName = String(act.brandName).trim().toUpperCase();
+            if (act.homeCity) state.settings.homeCity = String(act.homeCity).trim();
+            if (act.currency) state.settings.currency = String(act.currency).trim();
+            state.metaUpdatedAt.brand = Date.now();
+            saveLocalSettings();
+            await persistMetaTimestamps();
+            applyBrandIdentity();
+            done.push('Brand identity updated');
+          } else if (act.type === 'add_store' && (act.name || act.url)) {
+            if (!undoSnap.customStores) undoSnap.customStores = getActiveCustomStores().map(s => ({ ...s }));
+            const stores = getActiveCustomStores();
+            let url = String(act.url || '').trim();
+            if (url && !/^https?:\/\//i.test(url)) url = 'https://' + url;
+            stores.push({ id: 'st_' + Date.now(), name: String(act.name || extractHostFromUrl(url)).trim(), url });
+            state.settings.customStores = normalizeCustomStores(stores);
+            state.settings.preferredStores = state.settings.customStores.map(s => s.name).join(', ');
+            state.metaUpdatedAt.brand = Date.now();
+            saveLocalSettings();
+            await persistMetaTimestamps();
+            renderCustomStoresTable();
+            done.push(`Added outlet: ${act.name || url}`);
+          } else if (act.type === 'remove_store' && act.name) {
+            if (!undoSnap.customStores) undoSnap.customStores = getActiveCustomStores().map(s => ({ ...s }));
+            const target = String(act.name).toLowerCase();
+            state.settings.customStores = getActiveCustomStores().filter(s => !s.name.toLowerCase().includes(target) && !s.url.toLowerCase().includes(target));
+            state.settings.preferredStores = state.settings.customStores.map(s => s.name).join(', ');
+            state.metaUpdatedAt.brand = Date.now();
+            saveLocalSettings();
+            await persistMetaTimestamps();
+            renderCustomStoresTable();
+            done.push(`Removed outlet: ${act.name}`);
+          } else if (act.type === 'remember_preference' && act.text) {
+            const polarity = String(act.polarity || 'like').toLowerCase();
+            if (polarity === 'dislike') {
+              await recordDobiSignal('chat_dislike', act.text, -2, { explicitDislike: act.text });
+              state.dna.avoid = (state.dna.avoid ? state.dna.avoid.trim() + '\n' : '') + `- DOBI learned: ${act.text}`;
+              await persistDNA();
+              done.push('Saved dislike to DOBI Memory');
+            } else {
+              await recordDobiSignal('chat_like', act.text, 2, { explicitLike: act.text });
+              done.push('Saved affinity to DOBI Memory');
+            }
+          } else if (act.type === 'update_item' && act.id) {
+            const it = state.items.find(i => i.id.toUpperCase() === String(act.id).toUpperCase());
+            if (it) {
+              if (act.name) it.name = act.name;
+              if (act.brand) it.brand = act.brand;
+              if (act.color) it.color = act.color;
+              if (act.notes) it.notes = act.notes;
+              if (typeof act.inLaundry === 'boolean') it.inLaundry = act.inLaundry;
+              if (act.formality) it.formality = normalizeFormalities(act.formality);
+              if (act.season) it.season = normalizeSeasons(act.season);
+              if (act.logWear) { it.wearCount = (it.wearCount || 0) + 1; it.lastWorn = new Date().toISOString().slice(0, 10); }
+              it.updatedAt = Date.now();
+              await persistItems();
+              renderCloset();
+              done.push(`Updated ${it.id}`);
+            }
+          } else if (act.type === 'update_profile' && act.fields && typeof act.fields === 'object') {
+            ['age', 'height', 'weight', 'fatPercent', 'build', 'complexion', 'undertone', 'hair', 'colorSeason'].forEach(f => {
+              if (typeof act.fields[f] === 'string' && act.fields[f].trim()) state.profile[f] = act.fields[f].trim();
+            });
+            await persistProfile();
+            updateStudioProfilePill();
+            loadProfileAndDNAInputs();
+            done.push('Updated Profile & DNA');
+          } else if (act.type === 'add_occasion_chip' && act.label) {
+            state.customOccasions.push({ label: String(act.label).trim(), prompt: String(act.prompt || act.label).trim() });
+            await persistCustomOccasions();
+            renderCustomOccasionChips();
+            done.push(`Added Atelier chip: ${act.label}`);
+          } else if (act.type === 'navigate' && act.view) {
+            const validViews = ['closet', 'lookbook', 'style', 'pack', 'buy', 'radar', 'dna', 'settings'];
+            if (validViews.includes(act.view)) {
+              switchView(act.view);
+              done.push(`Opened ${act.view}`);
+              if (act.view === 'style' && act.occasionPrompt) {
+                const inp = document.getElementById('eventPrompt');
+                if (inp) { inp.value = act.occasionPrompt; generateOutfits(); }
+              }
+            }
+          } else if (act.type === 'trigger_sync') {
+            syncWithCloud('merge');
+            done.push('Started Cloud Vault Sync');
+          } else if (act.type === 'trigger_audit') {
+            switchView('radar');
+            runGapAudit();
+            done.push('Started Gap Analyzer Audit');
+          }
+        } catch (err) {
+          console.error('DOBI action error:', err);
+        }
+      }
+
+      if (Object.keys(undoSnap).length) state.dobiLastUndo = undoSnap;
+      return done;
+    }
+
+    async function sendDobiMessage() {
+      const inp = document.getElementById('dobiChatInput');
+      const btn = document.getElementById('dobiSendBtn');
+      const userText = (inp?.value || '').trim();
+      if (!userText) return;
+
+      inp.value = '';
+      state.dobiChat.push({ role: 'user', text: userText, ts: Date.now() });
+      renderDobiChatMessages();
+
+      btn.disabled = true; btn.textContent = '...';
+      const activeSec = document.querySelector('.view-section.active');
+      const activeView = (activeSec?.id || 'closet').replace(/^view-/, '');
+      const visibleCopyKeys = Array.from((activeSec || document).querySelectorAll('[data-copy-key]'))
+        .slice(0, 35)
+        .map(el => ({ key: el.getAttribute('data-copy-key'), current: el.textContent.trim() }));
+
+      const systemText = `You are DOBI, the private in-app stylist, memory keeper, and live app operator embedded inside PRIVÉ (a minimalist luxury menswear web app).
+${buildClientProfileText()}
+
+STYLE CONSTITUTION:
+${state.dna.constitution}
+AVOID:
+${state.dna.avoid}
+${buildPinterestBrainContext() ? '\n' + buildPinterestBrainContext() + '\n' : ''}${buildDobiMemoryContext() ? '\n' + buildDobiMemoryContext() + '\n' : ''}
+CURRENT APP STATE:
+- Active Page: ${activeView}
+- Wardrobe Count: ${state.items.length} pieces | Lookbook: ${state.lookbook.length} looks | Gap Audits: ${state.gapReports.length}
+- Approved Outlets: ${JSON.stringify(getActiveCustomStores().map(s => ({ name: s.name, url: s.url })))}
+- Editable Copy Keys on Current Page: ${JSON.stringify(visibleCopyKeys)}
+- Wardrobe Catalog: ${JSON.stringify(buildCatalogSummary(false))}
+
+LIVE ACTIONS YOU CAN EXECUTE DIRECTLY IN THE APP (include in the "actions" array ONLY when the user asks you to make a change, save a preference, edit text, tweak theme, add a store, update a garment, navigate, or trigger sync/audit):
+1. { "type": "update_copy", "key": "exact data-copy-key from list above or nav.wardrobe/nav.lookbook/nav.atelier/nav.voyage/nav.acquisitions/nav.edit/nav.dossier/nav.preferences", "value": "New luxury wording" }
+2. { "type": "update_theme", "bg": "#ffffff", "studio": "#f2efe9", "ink": "#000000", "customCss": "optional safe CSS", "reset": false }
+3. { "type": "update_brand", "brandName": "PRIVÉ", "homeCity": "Noida", "currency": "₹" }
+4. { "type": "add_store", "name": "Store Name", "url": "https://..." }
+5. { "type": "remove_store", "name": "Store Name" }
+6. { "type": "remember_preference", "polarity": "like | dislike", "text": "Concise preference rule" }
+7. { "type": "update_item", "id": "OW001", "inLaundry": true, "logWear": false, "formality": ["Formal"], "season": ["Winter"], "notes": "..." }
+8. { "type": "update_profile", "fields": { "weight": "70 kg" } }
+9. { "type": "add_occasion_chip", "label": "Date Night", "prompt": "Candlelit date night — sharp tailoring" }
+10. { "type": "navigate", "view": "closet|lookbook|style|pack|buy|radar|dna|settings", "occasionPrompt": "optional prompt to auto-compose in Atelier" }
+11. { "type": "trigger_sync" } or { "type": "trigger_audit" }
+
+HONESTY BOUNDARY: If the user asks for a brand-new complex software feature or page architecture that cannot be done via the live actions above, answer honestly that live chat handles styling, memory, copy, theme CSS, wardrobe edits, store links, and navigation—while brand-new pages/code modules still need a quick index.html update.
+
+Return ONLY valid JSON:
+{
+  "reply": "Warm, direct, refined, concise response as DOBI.",
+  "actions": []
+}`;
+
+      const recentTurns = state.dobiChat.slice(-8).map(m => `${m.role === 'user' ? 'CLIENT' : 'DOBI'}: ${m.text}`).join('\n');
+      try {
+        const res = await callGemini({
+          systemText,
+          parts: [{ text: `RECENT CONVERSATION:\n${recentTurns}\n\nRespond to the client's latest message as DOBI.` }],
+          expectJson: true
+        });
+        const actionsDone = await executeDobiActions(res.actions || []);
+        state.dobiChat.push({
+          role: 'assistant',
+          text: String(res.reply || 'Done.').trim(),
+          actionsDone,
+          ts: Date.now()
+        });
+        await persistDobiChat();
+        renderDobiChatMessages();
+      } catch (err) {
+        state.dobiChat.push({ role: 'assistant', text: `I hit a snag: ${err.message}`, ts: Date.now() });
+        renderDobiChatMessages();
+      } finally {
+        btn.disabled = false; btn.textContent = 'SEND';
+      }
+    }
+
     /* ============================================================
        BOOTSTRAP
     ============================================================ */
@@ -6524,12 +8469,24 @@ Return ONLY valid JSON:
       document.body.classList.toggle('studio-blend', !!state.settings.studioBlend);
 
       await openDB();
-      const [savedItems, savedTrips, savedDna, savedLookbook, savedProfile, savedBuy, savedGap, savedCopy, savedDeleted, savedMeta, savedPinterest] = await Promise.all([
+      const [savedItems, savedTrips, savedDna, savedLookbook, savedProfile, savedBuy, savedGap, savedGapReports, savedCopy, savedDeleted, savedMeta, savedPinterest, savedPrivAuth, savedDobiMemory, savedDobiChat, savedDobiTheme, savedOccasions] = await Promise.all([
         dbGet('items'), dbGet('trips'), dbGet('dna'), dbGet('lookbook'),
-        dbGet('profile'), dbGet('buyHistory'), dbGet('gapReport'),
+        dbGet('profile'), dbGet('buyHistory'), dbGet('gapReport'), dbGet('gapReports'),
         dbGet('copyOverrides'), dbGet('deletedIds'), dbGet('metaUpdatedAt'),
-        dbGet('pinterest')
+        dbGet('pinterest'), dbGet('devicePrivateAuth'),
+        dbGet('dobiMemory'), dbGet('dobiChat'), dbGet('dobiTheme'), dbGet('customOccasions')
       ]);
+
+      // Restore remembered credentials from IndexedDB fallback if localStorage was ever cleared
+      if (savedPrivAuth && typeof savedPrivAuth === 'object') {
+        if (savedPrivAuth.ghRemember !== false) {
+          if (!state.settings.ghOwner && savedPrivAuth.ghOwner) state.settings.ghOwner = savedPrivAuth.ghOwner;
+          if ((!state.settings.ghRepo || state.settings.ghRepo === 'prive-vault') && savedPrivAuth.ghRepo) state.settings.ghRepo = savedPrivAuth.ghRepo;
+          if (!state.settings.ghToken && savedPrivAuth.ghToken) state.settings.ghToken = savedPrivAuth.ghToken;
+          state.settings.ghRemember = true;
+        }
+        if (!state.settings.apiKey && savedPrivAuth.apiKey) state.settings.apiKey = savedPrivAuth.apiKey;
+      }
 
       if (Array.isArray(savedItems)) state.items = savedItems.map(normalizeItem);
       else { state.items = DEMO_ITEMS.map(normalizeItem); await persistItems(); }
@@ -6543,14 +8500,31 @@ Return ONLY valid JSON:
       }
       else await persistProfile();
       if (Array.isArray(savedBuy)) state.buyHistory = savedBuy;
-      if (savedGap) state.gapReport = savedGap;
+      if (Array.isArray(savedGapReports) && savedGapReports.length) {
+        state.gapReports = savedGapReports;
+        state.gapReport = savedGapReports[0];
+      } else if (savedGap) {
+        const migrated = { id: savedGap.id || 'audit_legacy_1', createdTs: savedGap.createdTs || Date.now(), updatedAt: savedGap.updatedAt || Date.now(), ...savedGap };
+        state.gapReports = [migrated];
+        state.gapReport = migrated;
+      }
+      if (savedDobiMemory && typeof savedDobiMemory === 'object') {
+        state.dobiMemory = { events: [], likes: [], dislikes: [], tasteSummary: '', lastSynthesizedAt: '', lastEventCountAtSynth: 0, ...savedDobiMemory };
+      }
+      if (Array.isArray(savedDobiChat)) state.dobiChat = savedDobiChat;
+      if (savedDobiTheme && typeof savedDobiTheme === 'object') {
+        state.dobiTheme = { bg: '', studio: '', ink: '', customCss: '', ...savedDobiTheme };
+      }
+      if (Array.isArray(savedOccasions)) state.customOccasions = savedOccasions;
+      state.settings.customStores = normalizeCustomStores(state.settings.customStores);
       if (savedCopy && typeof savedCopy === 'object') state.copyOverrides = savedCopy;
       if (savedDeleted && typeof savedDeleted === 'object') {
         state.deletedIds = {
           items: savedDeleted.items || {},
           lookbook: savedDeleted.lookbook || {},
           trips: savedDeleted.trips || {},
-          pins: savedDeleted.pins || {}
+          pins: savedDeleted.pins || {},
+          gapReports: savedDeleted.gapReports || {}
         };
       }
       if (savedPinterest && typeof savedPinterest === 'object') {
@@ -6596,12 +8570,16 @@ Return ONLY valid JSON:
         }
       });
 
+      applyDobiTheme();
+      renderCustomOccasionChips();
+      loadSettingsInputs();
       registerEditableCopyTargets();
       applyCopyOverrides();
       wireEditorialListeners();
       wirePinterestListeners();
       updateSyncIndicators();
       renderPinterestSection();
+      renderDobiMemorySection();
       updateStudioProfilePill();
       updateStudioPrefsLabel();
       syncStudioDockButton();
